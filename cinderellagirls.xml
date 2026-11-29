@@ -4,10 +4,26 @@
         <description><![CDATA[アイマスポータルのニュースをRSSで提供している非公式サイトです。]]></description>
         <link>https://idolmaster-official.jp/news</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sun, 29 Nov 2026 08:20:10 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 29 Nov 2026 19:00:33 GMT</lastBuildDate>
         <atom:link href="https://raw.githubusercontent.com/ogatomo21/idolmaster-unofficial-rss/refs/heads/rss/cinderellagirls.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Sun, 29 Nov 2026 08:20:10 GMT</pubDate>
+        <pubDate>Sun, 29 Nov 2026 19:00:33 GMT</pubDate>
         <language><![CDATA[ja]]></language>
+        <item>
+            <title><![CDATA[【シンデレラ】15th Anniversary シンデレラガール総選挙2026結果発表！各種報酬＆関連グッズの最新情報も！]]></title>
+            <description><![CDATA[#シンデレラ15thPARTY #シンデレラ15thPARTY_day2 #シンデレラガール総選挙2026結果発表]]></description>
+            <link>https://idolmaster-official.jp/news/01_20454.html</link>
+            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20454.html</guid>
+            <pubDate>Sun, 29 Nov 2026 12:30:00 GMT</pubDate>
+            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/1004/2026/11/2rkUzBzled3geWgwdWTslCMDgxdNOo3v.jpeg" length="0" type="image/jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[【シンデレラ】THE IDOLM@STER CINDERELLA GIRLS 15th ANNIVERSARY PARTY!!!! ~ for your ONE ~DAY2のご鑑賞ありがとうございました！本日の「告知内容まとめ」と「セットリスト」はこちら！！！]]></title>
+            <description><![CDATA[#シンデレラ15thPARTY_day2 #シンデレラガール総選挙2026結果発表]]></description>
+            <link>https://idolmaster-official.jp/news/01_20088.html</link>
+            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20088.html</guid>
+            <pubDate>Sun, 29 Nov 2026 12:20:00 GMT</pubDate>
+            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/021/2026/11/SHB5HRIyKCBJDOCSDFuBTSecTLWi4zoM.jpeg" length="0" type="image/jpeg"/>
+        </item>
         <item>
             <title><![CDATA[【シンデレラ】THE IDOLM@STER CINDERELLA GIRLS 15th ANNIVERSARY PARTY!!!! ~ for your ONE ~DAY1のご鑑賞ありがとうございました！本日の「告知内容まとめ」と「セットリスト」はこちら！！！]]></title>
             <description><![CDATA[#シンデレラ15thPARTY #シンデレラ15thPARTY_day1]]></description>
@@ -391,22 +407,6 @@
             <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20295.html</guid>
             <pubDate>Thu, 05 Nov 2026 09:05:00 GMT</pubDate>
             <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/023/2026/11/9PdBOUEwsp2FwEaLLjjlK4miH1nfGJoL.jpeg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[【シンデレラ】横浜マリンタワーとのコラボイベントが開催決定！]]></title>
-            <description><![CDATA[#デレマス ]]></description>
-            <link>https://idolmaster-official.jp/news/01_20258.html</link>
-            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20258.html</guid>
-            <pubDate>Thu, 05 Nov 2026 09:01:00 GMT</pubDate>
-            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/017/2026/11/zxFMRoW6B17pDWLY8nDszi4QTcS6tiCt.jpeg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[【シンデレラ】「ATHOME xR LIVE Apple of my アイ」の公式グッズ事前販売が11/5(木)よりスタート！]]></title>
-            <description><![CDATA[#シンデレラガールズ #あぷあい公演 #おかえりんご]]></description>
-            <link>https://idolmaster-official.jp/news/01_20285.html</link>
-            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20285.html</guid>
-            <pubDate>Thu, 05 Nov 2026 03:02:00 GMT</pubDate>
-            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/011/2026/11/oEkM3lA44zyc5DXGs6bDwamYbretETmU.jpeg" length="0" type="image/jpeg"/>
         </item>
     </channel>
 </rss>
