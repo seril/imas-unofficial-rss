@@ -4,10 +4,18 @@
         <description><![CDATA[アイマスポータルのニュースをRSSで提供している非公式サイトです。]]></description>
         <link>https://idolmaster-official.jp/news</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sun, 29 Nov 2026 19:00:32 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 30 Nov 2026 09:29:19 GMT</lastBuildDate>
         <atom:link href="https://raw.githubusercontent.com/ogatomo21/idolmaster-unofficial-rss/refs/heads/rss/other.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Sun, 29 Nov 2026 19:00:32 GMT</pubDate>
+        <pubDate>Mon, 30 Nov 2026 09:29:19 GMT</pubDate>
         <language><![CDATA[ja]]></language>
+        <item>
+            <title><![CDATA[【 #ヴイアラ 】公式レギュラーラジオ番組『vα-liv がすくすく育つラジオ（卵）』の初回配信がインターネットラジオステーション音泉にて本日13時より開始！以降の配信は隔週月曜13時更新予定！メールも募集中！]]></title>
+            <description><![CDATA[#ヴイアラジオ_卵]]></description>
+            <link>https://idolmaster-official.jp/news/01_20473.html</link>
+            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20473.html</guid>
+            <pubDate>Mon, 30 Nov 2026 04:05:00 GMT</pubDate>
+            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/011/2026/11/XSI3jKhATDlZ4Wl0GTS0aOaZdH2yA9PO.jpeg" length="0" type="image/jpeg"/>
+        </item>
         <item>
             <title><![CDATA[【あと4時間！！ 】 #ヴイアラ 3rdLIVE＆MEETING -QONNECT AS ONE-の公式グッズ事前販売中！受注は本日11/29(日)まで！]]></title>
             <description><![CDATA[【あと4時間！！ 】 #ヴイアラ 3rdLIVE＆MEETING -QONNECT AS ONE-の公式グッズ事前販売中！受注は本日11/29(日)まで！]]></description>
@@ -399,14 +407,6 @@
             <guid isPermaLink="true">https://idolmaster-official.jp/news/01_19952.html</guid>
             <pubDate>Fri, 25 Sep 2026 08:00:00 GMT</pubDate>
             <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/019/2026/09/9lvIGNfdRLvCHPbeXa386ZUpQl1Er41R.jpeg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[【 #ヴイアラ 】インフォメーション配信発表まとめ！3rdLIVE&MEETINGが開催決定！！2027年1月30-31日に愛知・愛知県芸術劇場 大ホール、2027年3月21-22日に東京・日本工学院アリーナにて開催！初の二都市開催！！詳細は後日！]]></title>
-            <description><![CDATA[#ヴイアラ]]></description>
-            <link>https://idolmaster-official.jp/news/01_19972.html</link>
-            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_19972.html</guid>
-            <pubDate>Thu, 24 Sep 2026 12:00:00 GMT</pubDate>
-            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/010/2026/09/D6cvCNAJz0YotDDWK5TqsjYcU9FhylAb.jpeg" length="0" type="image/jpeg"/>
         </item>
     </channel>
 </rss>

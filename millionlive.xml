@@ -4,10 +4,18 @@
         <description><![CDATA[アイマスポータルのニュースをRSSで提供している非公式サイトです。]]></description>
         <link>https://idolmaster-official.jp/news</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sun, 29 Nov 2026 19:00:30 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 30 Nov 2026 09:29:15 GMT</lastBuildDate>
         <atom:link href="https://raw.githubusercontent.com/ogatomo21/idolmaster-unofficial-rss/refs/heads/rss/millionlive.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Sun, 29 Nov 2026 19:00:30 GMT</pubDate>
+        <pubDate>Mon, 30 Nov 2026 09:29:15 GMT</pubDate>
         <language><![CDATA[ja]]></language>
+        <item>
+            <title><![CDATA[【ミリシタ】期間限定イベント「プラチナスタートレジャー～ダンス・ダンス・ダンス～」を開催中！]]></title>
+            <description><![CDATA[#ミリシタ]]></description>
+            <link>https://idolmaster-official.jp/news/01_20453.html</link>
+            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20453.html</guid>
+            <pubDate>Mon, 30 Nov 2026 06:00:00 GMT</pubDate>
+            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/1001/2026/11/KsT3nc5BZS8oD5Lb6LosobmKbaBtuERs.jpeg" length="0" type="image/jpeg"/>
+        </item>
         <item>
             <title><![CDATA[【デレミリ合同】CLASH M@TCH!! 現地チケットのアソビストア一般会員2次先行が本日よりスタート！公式グッズの受注やオリジナルのぼりプロデュース権もエントリー受付中♪]]></title>
             <description><![CDATA[#デレミリ合同ライブ #カードフォリオ]]></description>
@@ -399,14 +407,6 @@
             <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20148.html</guid>
             <pubDate>Sun, 18 Oct 2026 06:00:00 GMT</pubDate>
             <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/1001/2026/10/QQV6hLRPRBNAbD1MTiz683YZxp1rHUNh.jpeg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[【本日まで！】《SEASONAL SNAPSHOT》1月に向けて舞浜 歩、百瀬莉緒が登場！「初日の出」をイメージしたグッズの受注は本日まで！！]]></title>
-            <description><![CDATA[#ミリオンシーズナル1月]]></description>
-            <link>https://idolmaster-official.jp/news/01_20180.html</link>
-            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20180.html</guid>
-            <pubDate>Sun, 18 Oct 2026 03:15:00 GMT</pubDate>
-            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/009/2026/10/zSyzG1dF7LDWvpAGMV33dBBCZotSMKYX.jpeg" length="0" type="image/jpeg"/>
         </item>
     </channel>
 </rss>
