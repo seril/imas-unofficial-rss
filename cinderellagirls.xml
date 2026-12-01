@@ -4,10 +4,26 @@
         <description><![CDATA[アイマスポータルのニュースをRSSで提供している非公式サイトです。]]></description>
         <link>https://idolmaster-official.jp/news</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Mon, 30 Nov 2026 23:55:19 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 01 Dec 2026 17:01:23 GMT</lastBuildDate>
         <atom:link href="https://raw.githubusercontent.com/ogatomo21/idolmaster-unofficial-rss/refs/heads/rss/cinderellagirls.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Mon, 30 Nov 2026 23:55:19 GMT</pubDate>
+        <pubDate>Tue, 01 Dec 2026 17:01:23 GMT</pubDate>
         <language><![CDATA[ja]]></language>
+        <item>
+            <title><![CDATA[【シンデレラ】12月11日より、新規描き下ろしイラスト『ピュア・ボタニカルver.』のグッズが「アイドルマスター オフィシャルショップ」に登場！]]></title>
+            <description><![CDATA[#imas_cg #デレマス]]></description>
+            <link>https://idolmaster-official.jp/news/01_20452.html</link>
+            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20452.html</guid>
+            <pubDate>Tue, 01 Dec 2026 02:03:00 GMT</pubDate>
+            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/017/2026/11/PcPLhP1sfi6aGcOJysRj7pT4VWpTbqNA.jpeg" length="0" type="image/jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[【シンデレラ】「お願い！シンデレラ」＆「シンデレラガール総選挙」楽曲2027年1月にサブスク追加配信決定！]]></title>
+            <description><![CDATA[#imas_cg #デレマス]]></description>
+            <link>https://idolmaster-official.jp/news/01_20461.html</link>
+            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20461.html</guid>
+            <pubDate>Tue, 01 Dec 2026 02:00:00 GMT</pubDate>
+            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/019/2026/11/ANAaFgHfzydHOM2oGxitqZgBjBnhBMzF.jpeg" length="0" type="image/jpeg"/>
+        </item>
         <item>
             <title><![CDATA[ 【シンデレラ】15th ANNIVERSARY PARTY!!!! ~ for your ONE ~ 本日11月30日(月)よりコメント付きアーカイブ開始！／アンケート実施のご案内]]></title>
             <description><![CDATA[#シンデレラ15thPARTY #シンデレラ15thPARTY_day1 #シンデレラ15thPARTY_day2]]></description>
@@ -391,22 +407,6 @@
             <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20300.html</guid>
             <pubDate>Sun, 08 Nov 2026 03:00:00 GMT</pubDate>
             <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/021/2026/10/By59yfLXivLMvqjog2AgfAdfvixyycxp.jpeg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[【デレミリ合同】CINDERELLA GIRLS × MILLION LIVE! CLASH M@TCH!!公式グッズ事前販売中！2ブランドのアイドル応援必須アイテム♪]]></title>
-            <description><![CDATA[#デレミリ合同ライブ]]></description>
-            <link>https://idolmaster-official.jp/news/01_20306.html</link>
-            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20306.html</guid>
-            <pubDate>Sat, 07 Nov 2026 04:00:00 GMT</pubDate>
-            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/007/2026/10/AmkcEHB1BBhusARmTG3p5Md8BTUSvAcv.jpeg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[【シンデレラ】11月21日(土)より『アイドルマスター シンデレラガールズ “シンデレラガール総選挙＆15th” Invitational P@rty !!』の開催が決定！本日より入場事前予約の抽選受付開始♬]]></title>
-            <description><![CDATA[#デレマス #シンデレラガール総選挙2026]]></description>
-            <link>https://idolmaster-official.jp/news/01_20309.html</link>
-            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20309.html</guid>
-            <pubDate>Fri, 06 Nov 2026 10:02:00 GMT</pubDate>
-            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/019/2026/11/8VQVtzhGkwGW3pZN5UFgMKppynkOUg9a.jpeg" length="0" type="image/jpeg"/>
         </item>
     </channel>
 </rss>

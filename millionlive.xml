@@ -4,10 +4,18 @@
         <description><![CDATA[アイマスポータルのニュースをRSSで提供している非公式サイトです。]]></description>
         <link>https://idolmaster-official.jp/news</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Mon, 30 Nov 2026 23:55:19 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 01 Dec 2026 17:01:23 GMT</lastBuildDate>
         <atom:link href="https://raw.githubusercontent.com/ogatomo21/idolmaster-unofficial-rss/refs/heads/rss/millionlive.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Mon, 30 Nov 2026 23:55:19 GMT</pubDate>
+        <pubDate>Tue, 01 Dec 2026 17:01:23 GMT</pubDate>
         <language><![CDATA[ja]]></language>
+        <item>
+            <title><![CDATA[【ミリオン】「アイドルマスター ミリオンライブ！」より、おくるみ姿がかわいい『くるみたぴぬい Vol.4/Vol.5』が発売決定＆本日より先行予約開始✨✨]]></title>
+            <description><![CDATA[#ミリオンライブ]]></description>
+            <link>https://idolmaster-official.jp/news/01_20451.html</link>
+            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20451.html</guid>
+            <pubDate>Tue, 01 Dec 2026 03:00:00 GMT</pubDate>
+            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/023/2026/11/iM4kFNLCdZTfUsssvlDdzmtm4OipjNzI.jpeg" length="0" type="image/jpeg"/>
+        </item>
         <item>
             <title><![CDATA[【ミリシタ】期間限定イベント「プラチナスタートレジャー～ダンス・ダンス・ダンス～」を開催中！]]></title>
             <description><![CDATA[#ミリシタ]]></description>
@@ -399,14 +407,6 @@
             <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20037.html</guid>
             <pubDate>Sun, 18 Oct 2026 09:00:00 GMT</pubDate>
             <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/017/2026/10/Ma9pk2qzgH0SdhDzi3llNKoLQpbyJtYn.jpeg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[【ミリシタ】期間限定イベントX-STREAM THEATER「プラチナスターティアラ～ハピピス♡～」を開催中！]]></title>
-            <description><![CDATA[#ミリシタ]]></description>
-            <link>https://idolmaster-official.jp/news/01_20148.html</link>
-            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20148.html</guid>
-            <pubDate>Sun, 18 Oct 2026 06:00:00 GMT</pubDate>
-            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/1001/2026/10/QQV6hLRPRBNAbD1MTiz683YZxp1rHUNh.jpeg" length="0" type="image/jpeg"/>
         </item>
     </channel>
 </rss>
