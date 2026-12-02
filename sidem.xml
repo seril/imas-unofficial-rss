@@ -4,10 +4,18 @@
         <description><![CDATA[アイマスポータルのニュースをRSSで提供している非公式サイトです。]]></description>
         <link>https://idolmaster-official.jp/news</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Tue, 01 Dec 2026 17:01:23 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 02 Dec 2026 22:24:25 GMT</lastBuildDate>
         <atom:link href="https://raw.githubusercontent.com/ogatomo21/idolmaster-unofficial-rss/refs/heads/rss/sidem.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Tue, 01 Dec 2026 17:01:23 GMT</pubDate>
+        <pubDate>Wed, 02 Dec 2026 22:24:25 GMT</pubDate>
         <language><![CDATA[ja]]></language>
+        <item>
+            <title><![CDATA[【SideMF@NFES】「劇場版 アイドルマスター SideM F＠NTASTIC BATTLE FES ～Who goes first～」一部劇場にて3週目の続映が決定！]]></title>
+            <description><![CDATA[#SideM #劇場版SideMFANFES_WGF]]></description>
+            <link>https://idolmaster-official.jp/news/01_20476.html</link>
+            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20476.html</guid>
+            <pubDate>Wed, 02 Dec 2026 08:00:00 GMT</pubDate>
+            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/009/2026/12/8PnfDuIJLm4dPtAjyWxWYJ0WX4bGuqJB.jpeg" length="0" type="image/jpeg"/>
+        </item>
         <item>
             <title><![CDATA[【SideM】「アイドルマスター SideM×アイドリッシュセブン」初のコラボライブイベント『Jupiter × TRIGGER F@NTASTIC VISIBLIVE FES "JubilanT"』2027年5月8日(土)・5月9日(日)に開催決定！]]></title>
             <description><![CDATA[#SideMアイナナ_JT #SideM #アイナナ]]></description>
@@ -399,14 +407,6 @@
             <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20165.html</guid>
             <pubDate>Thu, 15 Oct 2026 09:00:00 GMT</pubDate>
             <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/1004/2026/10/qTm0INZkUvaenl6VnSAPCn0BPty6fENS.jpeg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[ 【SideM】THE IDOLM@STER SideM 2DMV公開記念グッズ第3弾発売決定！]]></title>
-            <description><![CDATA[#SideM #315ソング]]></description>
-            <link>https://idolmaster-official.jp/news/01_20074.html</link>
-            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20074.html</guid>
-            <pubDate>Thu, 15 Oct 2026 03:00:00 GMT</pubDate>
-            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/1002/2021/09/14/アイマスブログ用SideMロゴ_2.jpg" length="0" type="image/jpeg"/>
         </item>
     </channel>
 </rss>
