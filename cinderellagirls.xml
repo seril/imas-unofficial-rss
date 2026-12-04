@@ -4,10 +4,34 @@
         <description><![CDATA[アイマスポータルのニュースをRSSで提供している非公式サイトです。]]></description>
         <link>https://idolmaster-official.jp/news</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Fri, 04 Dec 2026 01:45:36 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 04 Dec 2026 13:44:44 GMT</lastBuildDate>
         <atom:link href="https://raw.githubusercontent.com/ogatomo21/idolmaster-unofficial-rss/refs/heads/rss/cinderellagirls.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Fri, 04 Dec 2026 01:45:36 GMT</pubDate>
+        <pubDate>Fri, 04 Dec 2026 13:44:44 GMT</pubDate>
         <language><![CDATA[ja]]></language>
+        <item>
+            <title><![CDATA[【765】【シンデレラ】12月12・13日大阪・オリックス劇場にて開催される「xR LIVE REVIVAL」　会場物販情報公開！現地チケット締切は明日まで！]]></title>
+            <description><![CDATA[#アイマスxR_REVIVAL #はんげつ_REVIVAL #トイボ公演_もういっかい]]></description>
+            <link>https://idolmaster-official.jp/news/01_20523.html</link>
+            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20523.html</guid>
+            <pubDate>Fri, 04 Dec 2026 10:00:00 GMT</pubDate>
+            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/010/2026/12/jZpuOjMcE7wxB2iybbt8oKL5SCU2vPsi.jpeg" length="0" type="image/jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[【シンデレラ】15th ANNIVERSARY PARTY!!!! ~ for your ONE ~ 同時視聴上映会は今週末開催！配信視聴チケット販売中！]]></title>
+            <description><![CDATA[#シンデレラ15thPARTY ]]></description>
+            <link>https://idolmaster-official.jp/news/01_20501.html</link>
+            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20501.html</guid>
+            <pubDate>Fri, 04 Dec 2026 03:00:00 GMT</pubDate>
+            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/011/2026/12/42pOfQqoEtUh1TKgb1TQaQTnNhgHfK4P.jpeg" length="0" type="image/jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[【シンデレラ】本日18時から！トークショーイベントを含む各種コラボチケットとホテル予約の先着販売開始！グッズ情報なども公開♪]]></title>
+            <description><![CDATA[#imas_cg #デレマス]]></description>
+            <link>https://idolmaster-official.jp/news/01_20503.html</link>
+            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20503.html</guid>
+            <pubDate>Fri, 04 Dec 2026 03:00:00 GMT</pubDate>
+            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/017/2026/12/ntpDcuFpWYnNaRcDujn26cTOqsrePXyy.jpeg" length="0" type="image/jpeg"/>
+        </item>
         <item>
             <title><![CDATA[【YouTube】「15th ANNIVERSARY PARTY!!!! シンデレラバンドのリハーサル＆ステージ紹介！」公開のお知らせ【アイドルマスターチャンネル】]]></title>
             <description><![CDATA[#アイマスch #imas_cg #シンデレラ15thPARTY]]></description>
@@ -383,30 +407,6 @@
             <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20364.html</guid>
             <pubDate>Thu, 12 Nov 2026 03:25:00 GMT</pubDate>
             <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/007/2026/11/vg90VT3b2wYdkiC72rtko789QHIZNYok.jpeg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[【シンデレラ】「THE IDOLM@STER CINDERELLA GIRLS 15th ANNIVERSARY PARTY!!!! ~ for your ONE ~」配信チケットの販売がスタート！現地物販情報も公開♪]]></title>
-            <description><![CDATA[#シンデレラ15thPARTY]]></description>
-            <link>https://idolmaster-official.jp/news/01_20334.html</link>
-            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20334.html</guid>
-            <pubDate>Thu, 12 Nov 2026 03:03:00 GMT</pubDate>
-            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/021/2026/11/sE1tBHbnVHo83MExmxMLMBS63FL5MxDu.jpeg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[【ラジオ】「IM＠S RADIO」次回放送は11月24日(火)20時～ ゲスト三瓶 由布子さん！]]></title>
-            <description><![CDATA[#アイマスch #ラジマス ]]></description>
-            <link>https://idolmaster-official.jp/news/01_20291.html</link>
-            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20291.html</guid>
-            <pubDate>Tue, 10 Nov 2026 11:50:00 GMT</pubDate>
-            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/002/2026/11/xWzXzMOjVToOY0w2ySVWbRYuLQUPMFT8.jpeg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[【デレミリ合同】CINDERELLA GIRLS × MILLION LIVE! CLASH M@TCH!!公式グッズ事前販売中！2ブランドのアイドル応援必須アイテム♪]]></title>
-            <description><![CDATA[#デレミリ合同ライブ]]></description>
-            <link>https://idolmaster-official.jp/news/01_20307.html</link>
-            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20307.html</guid>
-            <pubDate>Sun, 08 Nov 2026 09:30:00 GMT</pubDate>
-            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/007/2026/10/AmkcEHB1BBhusARmTG3p5Md8BTUSvAcv.jpeg" length="0" type="image/jpeg"/>
         </item>
     </channel>
 </rss>
