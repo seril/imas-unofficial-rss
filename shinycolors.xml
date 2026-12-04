@@ -4,10 +4,34 @@
         <description><![CDATA[アイマスポータルのニュースをRSSで提供している非公式サイトです。]]></description>
         <link>https://idolmaster-official.jp/news</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Wed, 02 Dec 2026 22:24:25 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 04 Dec 2026 01:45:36 GMT</lastBuildDate>
         <atom:link href="https://raw.githubusercontent.com/ogatomo21/idolmaster-unofficial-rss/refs/heads/rss/shinycolors.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Wed, 02 Dec 2026 22:24:25 GMT</pubDate>
+        <pubDate>Fri, 04 Dec 2026 01:45:36 GMT</pubDate>
         <language><![CDATA[ja]]></language>
+        <item>
+            <title><![CDATA[【REFRAC7IONS】「shiny, the first REFRAC7IONS " Still blue "」会場にてクレーンゲームが楽しめるBANPRESTO TRUCKが登場♪本日からプレイ券抽選開始！ユアクマ型のちびぐるみ専用おくるみショルダーの販売も決定！]]></title>
+            <description><![CDATA[#シャニマス #シャイニーカラーズ]]></description>
+            <link>https://idolmaster-official.jp/news/01_20491.html</link>
+            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20491.html</guid>
+            <pubDate>Thu, 03 Dec 2026 07:00:00 GMT</pubDate>
+            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/019/2026/12/GxoubgWXOtO2hp22kuGYR0bihinNkOUy.jpeg" length="0" type="image/jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[【シャニマス】「SHINY Style COLLECTION」グッズ第4弾に「Σ Desire」が登場！PJ: REFRAC7IONS全7ユニットのメモリアルグッズも受注中！]]></title>
+            <description><![CDATA[#シャイニーカラーズ #シャニマス #SHINY_Style_COLLECTION]]></description>
+            <link>https://idolmaster-official.jp/news/01_20481.html</link>
+            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20481.html</guid>
+            <pubDate>Thu, 03 Dec 2026 06:05:00 GMT</pubDate>
+            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/021/2026/12/PZp6SFJW9sLJMwqsPjgHAM50JblnZO6D.jpeg" length="0" type="image/jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[【REFRAC7IONS】「shiny, the first REFRAC7IONS " Still blue "」現地会場物販の実施が決定！物販整理券受付は12月4日(金)13:00よりスタート！カードフォリオ シャイニーカラーズver. vol.3も販売予定！]]></title>
+            <description><![CDATA[#シャニマス_リフラクションズライブ #シャニマス]]></description>
+            <link>https://idolmaster-official.jp/news/01_20484.html</link>
+            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20484.html</guid>
+            <pubDate>Thu, 03 Dec 2026 06:00:00 GMT</pubDate>
+            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/021/2026/12/0UBfH2oczwMtCpIJFZyGvh3CbuUZfQND.jpeg" length="0" type="image/jpeg"/>
+        </item>
         <item>
             <title><![CDATA[【シャニマスオケ2027】「THE IDOLM@STER SHINY COLORS ORCHESTRA CONCERT -Radiant Chord-」公式グッズ事前販売ファイナルが本日12月2日(水)よりスタート！！]]></title>
             <description><![CDATA[#シャニマスオケ2027 #シャニマス #シャイニーカラーズ]]></description>
@@ -17,20 +41,20 @@
             <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/013/2026/12/SMkeGb5xHNFRCz0l2wyua87thIpBzJSS.jpeg" length="0" type="image/jpeg"/>
         </item>
         <item>
-            <title><![CDATA[明日まで！【SideMシャニマス対バンライブ】「THE IDOLM@STER SideM × SHINY COLORS SPARKLE SHOWDOWN」アソビストアプレミアム会員2次先行は11/29(日)まで！]]></title>
-            <description><![CDATA[#SideMシャニマス対バンライブ #SideM  #シャニマス]]></description>
-            <link>https://idolmaster-official.jp/news/01_20433.html</link>
-            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20433.html</guid>
-            <pubDate>Sat, 28 Nov 2026 03:00:00 GMT</pubDate>
-            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/013/2026/11/EAr53cmFDuRq8OZzgkDLcQ5NGjsX52VO.jpeg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
             <title><![CDATA[【283_noctchill】◆12月1日(火)まで！◆アソビストア一般会員先行「283 Production LIVE Performance noctchill」のお申込みは12月1日(火)23:59まで！]]></title>
             <description><![CDATA[#ノクチル_さよなら透明]]></description>
             <link>https://idolmaster-official.jp/news/01_20444.html</link>
             <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20444.html</guid>
             <pubDate>Sat, 28 Nov 2026 03:00:00 GMT</pubDate>
             <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/010/2026/11/Kqh5iXCEZca0ekTXSilRhQIVpMWyal35.jpeg" length="0" type="image/jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[明日まで！【SideMシャニマス対バンライブ】「THE IDOLM@STER SideM × SHINY COLORS SPARKLE SHOWDOWN」アソビストアプレミアム会員2次先行は11/29(日)まで！]]></title>
+            <description><![CDATA[#SideMシャニマス対バンライブ #SideM  #シャニマス]]></description>
+            <link>https://idolmaster-official.jp/news/01_20433.html</link>
+            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20433.html</guid>
+            <pubDate>Sat, 28 Nov 2026 03:00:00 GMT</pubDate>
+            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/013/2026/11/EAr53cmFDuRq8OZzgkDLcQ5NGjsX52VO.jpeg" length="0" type="image/jpeg"/>
         </item>
         <item>
             <title><![CDATA[【シャニマス】pattythreeより「アイドルマスター シャイニーカラーズ」の一緒に暮らすぬいが登場！]]></title>
@@ -57,12 +81,12 @@
             <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/system/news_img.jpeg" length="0" type="image/jpeg"/>
         </item>
         <item>
-            <title><![CDATA[【ラジオ】「IM＠S RADIO」次回放送は12月8日(火)20時～ ゲストは11月29日発表予定！]]></title>
+            <title><![CDATA[【ラジオ】「IM＠S RADIO」次回放送は12月8日(火)20時～ ゲスト牧野 由依さん！]]></title>
             <description><![CDATA[#アイマスch #ラジマス ]]></description>
             <link>https://idolmaster-official.jp/news/01_20386.html</link>
             <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20386.html</guid>
             <pubDate>Tue, 24 Nov 2026 11:55:00 GMT</pubDate>
-            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/002/2026/11/Fgg4zx8GDsjMzLZigeaKvfPdES6FmWcN.jpeg" length="0" type="image/jpeg"/>
+            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/002/2026/12/gsNP5C6sqbr0DBKHX7PsBMaiaSJLnKVj.jpeg" length="0" type="image/jpeg"/>
         </item>
         <item>
             <title><![CDATA[【偶像大師系列】『THE IDOLM@STER Series POP-UP STORE in TAIPEI 2027 寶島紀行』確定舉辦！]]></title>
@@ -383,30 +407,6 @@
             <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20095.html</guid>
             <pubDate>Thu, 08 Oct 2026 06:00:00 GMT</pubDate>
             <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/021/2026/10/DYw1WFhVpWVasqxTkIx2NKlFHzPF7u3o.jpeg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[【シャニマス】『Fumage』コラボクルーズ ～船の上の撮影会～が、12月19日(土)・20日(日)に 開催決定！本日より抽選受付がスタート！]]></title>
-            <description><![CDATA[#シャニマス]]></description>
-            <link>https://idolmaster-official.jp/news/01_20083.html</link>
-            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20083.html</guid>
-            <pubDate>Tue, 06 Oct 2026 06:05:00 GMT</pubDate>
-            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/014/2026/10/lawPiHG0nhLMxt9xX22jnNLsEDXLaFuU.jpeg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[【アイマス20周年イヤー】東京都町田市のロコ「ふたマス!!!!!!」グッズセット　ふるさと納税返礼品＜2026年分＞がスタート🕊💛]]></title>
-            <description><![CDATA[#アイマス20周年イヤー #ふたマス]]></description>
-            <link>https://idolmaster-official.jp/news/01_20051.html</link>
-            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20051.html</guid>
-            <pubDate>Mon, 05 Oct 2026 01:05:00 GMT</pubDate>
-            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/017/2026/10/hLqkgNqr6LKAvZ9LLCwtHyj7baMAcCJ5.jpeg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[✧本日まで✧【REFRAC7IONS】「shiny, the first REFRAC7IONS " Still blue "」公式グッズ事前販売ファイナル＆協賛社グッズ販売は本日10月4日(日)まで！]]></title>
-            <description><![CDATA[#シャニマス_リフラクションズライブ #シャニマス #シャイニーカラーズ]]></description>
-            <link>https://idolmaster-official.jp/news/01_20052.html</link>
-            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20052.html</guid>
-            <pubDate>Sun, 04 Oct 2026 03:30:00 GMT</pubDate>
-            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/021/2026/09/NVYLshdzUeYhPusmat4a6ZkHXM9Q1qft.jpeg" length="0" type="image/jpeg"/>
         </item>
     </channel>
 </rss>
