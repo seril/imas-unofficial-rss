@@ -4,9 +4,9 @@
         <description><![CDATA[アイマスポータルのニュースをRSSで提供している非公式サイトです。]]></description>
         <link>https://idolmaster-official.jp/news</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sat, 05 Dec 2026 19:06:12 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 06 Dec 2026 08:33:38 GMT</lastBuildDate>
         <atom:link href="https://raw.githubusercontent.com/ogatomo21/idolmaster-unofficial-rss/refs/heads/rss/all.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Sat, 05 Dec 2026 19:06:12 GMT</pubDate>
+        <pubDate>Sun, 06 Dec 2026 08:33:38 GMT</pubDate>
         <language><![CDATA[ja]]></language>
         <item>
             <title><![CDATA[明日まで！ 【SideMF@NFES】「劇場版 アイドルマスター SideM F＠NTASTIC BATTLE FES ～Who goes first～」公開記念グッズの受注は12月6日まで！]]></title>
@@ -153,20 +153,20 @@
             <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/009/2026/12/3MyvZsUyOAd6rciplyRNx5j7O0G9IenM.jpeg" length="0" type="image/jpeg"/>
         </item>
         <item>
-            <title><![CDATA[【 #ヴイアラ 】3rdLIVE&MEETINGのアソビストア一般会員2次先行がスタート！お申込みの受付は12/15(火)23:59まで！]]></title>
-            <description><![CDATA[【 #ヴイアラ 】3rdLIVE&MEETINGのアソビストア一般会員2次先行がスタート！お申込みの受付は12/15(火)23:59まで！]]></description>
-            <link>https://idolmaster-official.jp/news/01_20474.html</link>
-            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20474.html</guid>
-            <pubDate>Tue, 01 Dec 2026 03:05:00 GMT</pubDate>
-            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/011/2026/11/68hvcQmEiCWEoudEZwxdOytLNJPaiiQj.jpeg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
             <title><![CDATA[【ミリオン】「アイドルマスター ミリオンライブ！」より、おくるみ姿がかわいい『くるみたぴぬい Vol.4/Vol.5』が発売決定＆本日より先行予約開始✨✨]]></title>
             <description><![CDATA[#ミリオンライブ]]></description>
             <link>https://idolmaster-official.jp/news/01_20451.html</link>
             <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20451.html</guid>
             <pubDate>Tue, 01 Dec 2026 03:00:00 GMT</pubDate>
             <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/023/2026/11/iM4kFNLCdZTfUsssvlDdzmtm4OipjNzI.jpeg" length="0" type="image/jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[【 #ヴイアラ 】3rdLIVE&MEETINGのアソビストア一般会員2次先行がスタート！お申込みの受付は12/15(火)23:59まで！]]></title>
+            <description><![CDATA[【 #ヴイアラ 】3rdLIVE&MEETINGのアソビストア一般会員2次先行がスタート！お申込みの受付は12/15(火)23:59まで！]]></description>
+            <link>https://idolmaster-official.jp/news/01_20474.html</link>
+            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20474.html</guid>
+            <pubDate>Tue, 01 Dec 2026 03:05:00 GMT</pubDate>
+            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/011/2026/11/68hvcQmEiCWEoudEZwxdOytLNJPaiiQj.jpeg" length="0" type="image/jpeg"/>
         </item>
         <item>
             <title><![CDATA[【シンデレラ】12月11日より、新規描き下ろしイラスト『ピュア・ボタニカルver.』のグッズが「アイドルマスター オフィシャルショップ」に登場！]]></title>
