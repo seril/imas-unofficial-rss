@@ -4,10 +4,26 @@
         <description><![CDATA[アイマスポータルのニュースをRSSで提供している非公式サイトです。]]></description>
         <link>https://idolmaster-official.jp/news</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sun, 06 Dec 2026 08:33:38 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 06 Dec 2026 19:03:00 GMT</lastBuildDate>
         <atom:link href="https://raw.githubusercontent.com/ogatomo21/idolmaster-unofficial-rss/refs/heads/rss/other.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Sun, 06 Dec 2026 08:33:38 GMT</pubDate>
+        <pubDate>Sun, 06 Dec 2026 19:03:00 GMT</pubDate>
         <language><![CDATA[ja]]></language>
+        <item>
+            <title><![CDATA[【 #ヴイアラ 】12月12日(土)14時より「レトラ BIRTHDAY ONLINE LIVE 2026」の同時視聴上映会が実施決定！レトラ本人もコメントで参加予定！バースデー記念グッズセットの受注は本日まで！！]]></title>
+            <description><![CDATA[#レトラ誕生祭2026]]></description>
+            <link>https://idolmaster-official.jp/news/01_20554.html</link>
+            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20554.html</guid>
+            <pubDate>Sun, 06 Dec 2026 10:15:00 GMT</pubDate>
+            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/011/2026/12/Istu2yiwzvg1myokwueVdEDOuySWaKV6.jpeg" length="0" type="image/jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[【 #ヴイアラ 】レトラ バースデー記念グッズセットの受注は本日12/6(日)まで！！実物写真も公開中！]]></title>
+            <description><![CDATA[ #レトラ誕生祭2026]]></description>
+            <link>https://idolmaster-official.jp/news/01_20514.html</link>
+            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20514.html</guid>
+            <pubDate>Sun, 06 Dec 2026 09:00:00 GMT</pubDate>
+            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/009/2026/11/tHAovXyyTdRksH9Xx7JwIriNcbeeMrlD.jpeg" length="0" type="image/jpeg"/>
+        </item>
         <item>
             <title><![CDATA[【 #ヴイアラ 】3rdLIVE&MEETINGのアソビストア一般会員2次先行がスタート！お申込みの受付は12/15(火)23:59まで！]]></title>
             <description><![CDATA[【 #ヴイアラ 】3rdLIVE&MEETINGのアソビストア一般会員2次先行がスタート！お申込みの受付は12/15(火)23:59まで！]]></description>
@@ -391,22 +407,6 @@
             <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20045.html</guid>
             <pubDate>Thu, 01 Oct 2026 11:55:00 GMT</pubDate>
             <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/011/2026/10/O7VSRoPYNRBNtVlYsFgvyX2AWhrl9wiN.jpeg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[【765×961】xRライブ「765 PRODUCTION × 961 PRODUCTION IDOL ULTIMATE ONCE AND FOR ALL」出演アイドルの所属発表！]]></title>
-            <description><![CDATA[#xR_765vs961]]></description>
-            <link>https://idolmaster-official.jp/news/01_20034.html</link>
-            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20034.html</guid>
-            <pubDate>Tue, 29 Sep 2026 13:00:00 GMT</pubDate>
-            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/1004/2026/09/EkjZZtmWYDqCFi99VPZZnP1XiQAmg1WA.jpeg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[【生配信】「IM＠S RADIO」次回放送は10月13日(火)20時～ スタマス5周年特番 ゲスト山崎 はるかさん、田中 あいみさん！]]></title>
-            <description><![CDATA[#アイマスch #ラジマス #スタマス]]></description>
-            <link>https://idolmaster-official.jp/news/01_19986.html</link>
-            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_19986.html</guid>
-            <pubDate>Tue, 29 Sep 2026 12:25:00 GMT</pubDate>
-            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/002/2026/09/6jDalwr8rFASCzoVb1lO9hXHMTDXZZpY.jpeg" length="0" type="image/jpeg"/>
         </item>
     </channel>
 </rss>

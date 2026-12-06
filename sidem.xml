@@ -4,10 +4,18 @@
         <description><![CDATA[アイマスポータルのニュースをRSSで提供している非公式サイトです。]]></description>
         <link>https://idolmaster-official.jp/news</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sun, 06 Dec 2026 08:33:38 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 06 Dec 2026 19:03:00 GMT</lastBuildDate>
         <atom:link href="https://raw.githubusercontent.com/ogatomo21/idolmaster-unofficial-rss/refs/heads/rss/sidem.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Sun, 06 Dec 2026 08:33:38 GMT</pubDate>
+        <pubDate>Sun, 06 Dec 2026 19:03:00 GMT</pubDate>
         <language><![CDATA[ja]]></language>
+        <item>
+            <title><![CDATA[【SideMプロミ2027】イベント公式グッズ事前販売受注は本日締め切り！一部アイテムのサンプル画像も公開中！]]></title>
+            <description><![CDATA[#SideM #SideMプロミ2027]]></description>
+            <link>https://idolmaster-official.jp/news/01_20552.html</link>
+            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20552.html</guid>
+            <pubDate>Sun, 06 Dec 2026 12:30:00 GMT</pubDate>
+            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/009/2026/12/V3IQqHE1Dz604OkVU32qZC5vFTTLJLti.jpeg" length="0" type="image/jpeg"/>
+        </item>
         <item>
             <title><![CDATA[明日まで！ 【SideMF@NFES】「劇場版 アイドルマスター SideM F＠NTASTIC BATTLE FES ～Who goes first～」公開記念グッズの受注は12月6日まで！]]></title>
             <description><![CDATA[#SideM #劇場版SideMFANFES_WGF #idolmaster]]></description>
@@ -399,14 +407,6 @@
             <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20196.html</guid>
             <pubDate>Tue, 27 Oct 2026 07:00:00 GMT</pubDate>
             <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/1002/2021/09/14/アイマスブログ用SideMロゴ_2.jpg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[【SideM】アイドルマスター SideM knick-knacks Vol.2 ポップアップストアが2026年11月13日(金)から開催！]]></title>
-            <description><![CDATA[#SideM]]></description>
-            <link>https://idolmaster-official.jp/news/01_20195.html</link>
-            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20195.html</guid>
-            <pubDate>Tue, 27 Oct 2026 06:00:00 GMT</pubDate>
-            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/017/2026/10/5jqwPacUQT50QlDDTXFNyJLBSMzpw9Dn.jpeg" length="0" type="image/jpeg"/>
         </item>
     </channel>
 </rss>
