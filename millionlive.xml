@@ -4,10 +4,42 @@
         <description><![CDATA[アイマスポータルのニュースをRSSで提供している非公式サイトです。]]></description>
         <link>https://idolmaster-official.jp/news</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Mon, 07 Dec 2026 09:28:23 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 08 Dec 2026 00:19:43 GMT</lastBuildDate>
         <atom:link href="https://raw.githubusercontent.com/ogatomo21/idolmaster-unofficial-rss/refs/heads/rss/millionlive.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Mon, 07 Dec 2026 09:28:23 GMT</pubDate>
+        <pubDate>Tue, 08 Dec 2026 00:19:43 GMT</pubDate>
         <language><![CDATA[ja]]></language>
+        <item>
+            <title><![CDATA[【ミリオン】『アイドルマスター ミリオンライブ！』FAMくじvol.3の販売が決定！✨]]></title>
+            <description><![CDATA[#ミリオンライブ]]></description>
+            <link>https://idolmaster-official.jp/news/01_20475.html</link>
+            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20475.html</guid>
+            <pubDate>Mon, 07 Dec 2026 12:01:00 GMT</pubDate>
+            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/023/2026/11/GIFp2oAAW4fywp11gTSqoPaIbwDi6kes.jpeg" length="0" type="image/jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[【ミリオンライブ】『9.5周年記念！ みんなでHop-Step-10th！ミリシタ生配信！ 』お知らせまとめ]]></title>
+            <description><![CDATA[#ミリシタ　#ミリオンライブ　]]></description>
+            <link>https://idolmaster-official.jp/news/01_20194.html</link>
+            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20194.html</guid>
+            <pubDate>Mon, 07 Dec 2026 12:00:00 GMT</pubDate>
+            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/002/2026/12/H8WPFQfs4P91GdBJIRKACD40lxGsc8bY.jpeg" length="0" type="image/jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[【ミリシタ10thLIVE】「THE IDOLM@STER MILLION LIVE! 10th ANNIVERSARY THANKS TO YOU THEATER DAYS」イベントサイト公開！＆アソビストアプレミアム会員先行が本日よりスタート！]]></title>
+            <description><![CDATA[#ミリオンライブ #ミリシタ10thLIVE]]></description>
+            <link>https://idolmaster-official.jp/news/01_20564.html</link>
+            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20564.html</guid>
+            <pubDate>Mon, 07 Dec 2026 12:00:00 GMT</pubDate>
+            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/021/2026/12/eUhC2Ac0uUkwP5NULNFkdcbXZ5Hxg2hE.jpeg" length="0" type="image/jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[【ミリオンライブ】『9.5周年記念！ みんなでHop-Step-10th！ミリシタ生配信！ 』放送記念！サイン入り描き下ろしイラスト色紙プレゼントキャンペーン実施中！]]></title>
+            <description><![CDATA[#ミリシタ9_5th生配信 #ミリシタ]]></description>
+            <link>https://idolmaster-official.jp/news/01_20296.html</link>
+            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20296.html</guid>
+            <pubDate>Mon, 07 Dec 2026 10:00:00 GMT</pubDate>
+            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/002/2026/12/5T0A54EwDix1XaI5jcTfsCB4tHR5OIxj.jpeg" length="0" type="image/jpeg"/>
+        </item>
         <item>
             <title><![CDATA[【YouTube】「【ラジオ】冒頭15分は誰でも聞ける！2026年12月メンバー限定配信」配信ページ公開のお知らせ【アイドルマスターチャンネル】]]></title>
             <description><![CDATA[#アイマスch]]></description>
@@ -375,38 +407,6 @@
             <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20223.html</guid>
             <pubDate>Fri, 30 Oct 2026 11:20:00 GMT</pubDate>
             <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/021/2026/10/IemT25uDUmFGGWJDOKpQgfqfyWckg6AU.jpeg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[✦受注期間延長のお知らせ✦ ミリオン12thのBlu-rayの受注期間を【11/12(木)】まで延長！]]></title>
-            <description><![CDATA[#ミリオン12th ]]></description>
-            <link>https://idolmaster-official.jp/news/01_20234.html</link>
-            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20234.html</guid>
-            <pubDate>Fri, 30 Oct 2026 04:04:00 GMT</pubDate>
-            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/009/2026/10/s4aNNv0ZpXPwz4kc5YIEBW4uDguYvvJE.jpeg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[【ミリオン】『アイドルマスター ミリオンライブ！』 ギネス世界記録™達成記念イベントを開催！]]></title>
-            <description><![CDATA[#ミリオンライブ]]></description>
-            <link>https://idolmaster-official.jp/news/01_20229.html</link>
-            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20229.html</guid>
-            <pubDate>Fri, 30 Oct 2026 03:01:00 GMT</pubDate>
-            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/019/2026/10/cQBo7Sah4M7eSb2puoL4VnzXnL3epqXp.jpeg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[【ミリアニ】コトブキヤより1/8スケールフィギュア「伊吹 翼-The Animation-」ご予約受付中！]]></title>
-            <description><![CDATA[#ミリオンライブ #ミリアニ]]></description>
-            <link>https://idolmaster-official.jp/news/01_20172.html</link>
-            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20172.html</guid>
-            <pubDate>Thu, 29 Oct 2026 09:01:00 GMT</pubDate>
-            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/023/2026/10/Z8DmHxGRwi8Jc9Esxheoy8RqHD3bxS3U.jpeg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[【アイドルマスターシリーズ】アーケードゲーム『アイドルマスター TOURS』に『アイドルマスター SideM』より、舞田類・山下次郎が登場！！]]></title>
-            <description><![CDATA[#ツアマス]]></description>
-            <link>https://idolmaster-official.jp/news/01_20220.html</link>
-            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20220.html</guid>
-            <pubDate>Thu, 29 Oct 2026 03:00:00 GMT</pubDate>
-            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/017/2026/10/FMGTITmoFkRF7Enq0ZCh3u3uVbZXGUnA.jpeg" length="0" type="image/jpeg"/>
         </item>
     </channel>
 </rss>
