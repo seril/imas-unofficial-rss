@@ -4,10 +4,26 @@
         <description><![CDATA[アイマスポータルのニュースをRSSで提供している非公式サイトです。]]></description>
         <link>https://idolmaster-official.jp/news</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Tue, 08 Dec 2026 00:19:42 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 08 Dec 2026 11:39:43 GMT</lastBuildDate>
         <atom:link href="https://raw.githubusercontent.com/ogatomo21/idolmaster-unofficial-rss/refs/heads/rss/cinderellagirls.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Tue, 08 Dec 2026 00:19:42 GMT</pubDate>
+        <pubDate>Tue, 08 Dec 2026 11:39:43 GMT</pubDate>
         <language><![CDATA[ja]]></language>
+        <item>
+            <title><![CDATA[【シンデレラ】「ATHOME xR LIVE Apple of my アイ」開催記念ラジオの配信が決定！アイドルへのおたよりを募集開始🍎]]></title>
+            <description><![CDATA[#あぷあい公演 #おかえりんご #あぷあいラジオ]]></description>
+            <link>https://idolmaster-official.jp/news/01_20528.html</link>
+            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20528.html</guid>
+            <pubDate>Tue, 08 Dec 2026 03:30:00 GMT</pubDate>
+            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/1004/2026/12/1mBJ6vbdChzwUhNKYt8lVbhWesCDSyKs.jpeg" length="0" type="image/jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[アニメ「アイドルマスターシンデレラガールズ」全25話をYouTube アイドルマスターchにて無料公開！THE IDOLM@STER CINDERELLA GIRLS anime series is now streaming for FREE!]]></title>
+            <description><![CDATA[#シンデレラガールズ15周年]]></description>
+            <link>https://idolmaster-official.jp/news/01_20568.html</link>
+            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20568.html</guid>
+            <pubDate>Tue, 08 Dec 2026 03:00:00 GMT</pubDate>
+            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/011/2026/12/yP1NL9xWe2jarLIpRmZWzQ8XX6jEHj1J.jpeg" length="0" type="image/jpeg"/>
+        </item>
         <item>
             <title><![CDATA[【YouTube】「【ラジオ】冒頭15分は誰でも聞ける！2026年12月メンバー限定配信」配信ページ公開のお知らせ【アイドルマスターチャンネル】]]></title>
             <description><![CDATA[#アイマスch]]></description>
@@ -391,22 +407,6 @@
             <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20379.html</guid>
             <pubDate>Fri, 13 Nov 2026 08:30:00 GMT</pubDate>
             <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/007/2026/10/AmkcEHB1BBhusARmTG3p5Md8BTUSvAcv.jpeg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[【シンデレラ】　＼本日より開始✨／「アイドルマスター シンデレラガールズ」15周年を記念したPOPUP「Parfait Coquette Celebration」事後通販受付開始‼🎀🍓]]></title>
-            <description><![CDATA[#imas_cg #デレマス]]></description>
-            <link>https://idolmaster-official.jp/news/01_20371.html</link>
-            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20371.html</guid>
-            <pubDate>Fri, 13 Nov 2026 08:02:00 GMT</pubDate>
-            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/019/2026/11/RSC0Xm0H7tDsNx1jI7v4IJQ8ClnMGciT.jpeg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[ ※今週末まで！【シンデレラ】グッズシリーズ「Memory Pict.」第8弾:｡･:*  8th Pict.（神崎蘭子・的場梨沙）の受注は11/15(日)まで！]]></title>
-            <description><![CDATA[#メモピク #デレマス #imas_cg]]></description>
-            <link>https://idolmaster-official.jp/news/01_20349.html</link>
-            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20349.html</guid>
-            <pubDate>Fri, 13 Nov 2026 04:00:00 GMT</pubDate>
-            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/021/2026/10/By59yfLXivLMvqjog2AgfAdfvixyycxp.jpeg" length="0" type="image/jpeg"/>
         </item>
     </channel>
 </rss>
