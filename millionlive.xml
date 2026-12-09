@@ -4,10 +4,18 @@
         <description><![CDATA[アイマスポータルのニュースをRSSで提供している非公式サイトです。]]></description>
         <link>https://idolmaster-official.jp/news</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Tue, 08 Dec 2026 11:39:43 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 09 Dec 2026 00:32:04 GMT</lastBuildDate>
         <atom:link href="https://raw.githubusercontent.com/ogatomo21/idolmaster-unofficial-rss/refs/heads/rss/millionlive.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Tue, 08 Dec 2026 11:39:43 GMT</pubDate>
+        <pubDate>Wed, 09 Dec 2026 00:32:04 GMT</pubDate>
         <language><![CDATA[ja]]></language>
+        <item>
+            <title><![CDATA[【ラジオ】「IM＠S RADIO」次回放送は12月22日(火)20時～ ゲスト関根 瞳さん！]]></title>
+            <description><![CDATA[#アイマスch #ラジマス ]]></description>
+            <link>https://idolmaster-official.jp/news/01_20485.html</link>
+            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20485.html</guid>
+            <pubDate>Tue, 08 Dec 2026 11:30:00 GMT</pubDate>
+            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/002/2026/12/VtAi7n0WrabDhAV5XY4ioI8K58HtenmS.jpeg" length="0" type="image/jpeg"/>
+        </item>
         <item>
             <title><![CDATA[【ミリオン】『アイドルマスター ミリオンライブ！』FAMくじvol.3の販売が決定！✨]]></title>
             <description><![CDATA[#ミリオンライブ]]></description>
@@ -15,14 +23,6 @@
             <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20475.html</guid>
             <pubDate>Mon, 07 Dec 2026 12:01:00 GMT</pubDate>
             <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/023/2026/11/GIFp2oAAW4fywp11gTSqoPaIbwDi6kes.jpeg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[【ミリシタ】9.5周年記念「ASOBI STOREでJewel★Party！キャンペーン」開催！]]></title>
-            <description><![CDATA[#ミリシタ #アソビストア #WEBSTORE #ジュエルを買うならアソビストア ]]></description>
-            <link>https://idolmaster-official.jp/news/01_20527.html</link>
-            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20527.html</guid>
-            <pubDate>Mon, 07 Dec 2026 12:00:00 GMT</pubDate>
-            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/011/2026/12/vISoRtDi2b5XY1Mct24EbjbLr3hKXOiw.jpeg" length="0" type="image/jpeg"/>
         </item>
         <item>
             <title><![CDATA[【ミリオンライブ】『9.5周年記念！ みんなでHop-Step-10th！ミリシタ生配信！ 』お知らせまとめ]]></title>
@@ -39,6 +39,14 @@
             <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20564.html</guid>
             <pubDate>Mon, 07 Dec 2026 12:00:00 GMT</pubDate>
             <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/021/2026/12/eUhC2Ac0uUkwP5NULNFkdcbXZ5Hxg2hE.jpeg" length="0" type="image/jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[【ミリシタ】9.5周年記念「ASOBI STOREでJewel★Party！キャンペーン」開催！]]></title>
+            <description><![CDATA[#ミリシタ #アソビストア #WEBSTORE #ジュエルを買うならアソビストア ]]></description>
+            <link>https://idolmaster-official.jp/news/01_20527.html</link>
+            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20527.html</guid>
+            <pubDate>Mon, 07 Dec 2026 12:00:00 GMT</pubDate>
+            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/011/2026/12/vISoRtDi2b5XY1Mct24EbjbLr3hKXOiw.jpeg" length="0" type="image/jpeg"/>
         </item>
         <item>
             <title><![CDATA[【ミリオンライブ】『9.5周年記念！ みんなでHop-Step-10th！ミリシタ生配信！ 』放送記念！サイン入り描き下ろしイラスト色紙プレゼントキャンペーン実施中！]]></title>
@@ -399,14 +407,6 @@
             <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20227.html</guid>
             <pubDate>Fri, 30 Oct 2026 12:00:00 GMT</pubDate>
             <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/007/2026/10/AmkcEHB1BBhusARmTG3p5Md8BTUSvAcv.jpeg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[【デレミリ合同ライブ】生配信『デレミリ合同ライブ「CLASH M@TCH!!」開催記念！ウォームアップ生配信』お知らせまとめ]]></title>
-            <description><![CDATA[#デレミリ合同ライブ #デレミリ合同ライブ生配信]]></description>
-            <link>https://idolmaster-official.jp/news/01_20183.html</link>
-            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20183.html</guid>
-            <pubDate>Fri, 30 Oct 2026 12:00:00 GMT</pubDate>
-            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/015/2026/10/AoV6aakrGmIDUpGv8LtROqSWvme6FQEC.jpeg" length="0" type="image/jpeg"/>
         </item>
     </channel>
 </rss>

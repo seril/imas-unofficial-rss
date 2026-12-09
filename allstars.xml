@@ -4,10 +4,18 @@
         <description><![CDATA[アイマスポータルのニュースをRSSで提供している非公式サイトです。]]></description>
         <link>https://idolmaster-official.jp/news</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Tue, 08 Dec 2026 11:39:43 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 09 Dec 2026 00:32:05 GMT</lastBuildDate>
         <atom:link href="https://raw.githubusercontent.com/ogatomo21/idolmaster-unofficial-rss/refs/heads/rss/allstars.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Tue, 08 Dec 2026 11:39:43 GMT</pubDate>
+        <pubDate>Wed, 09 Dec 2026 00:32:05 GMT</pubDate>
         <language><![CDATA[ja]]></language>
+        <item>
+            <title><![CDATA[【ラジオ】「IM＠S RADIO」次回放送は12月22日(火)20時～ ゲスト関根 瞳さん！]]></title>
+            <description><![CDATA[#アイマスch #ラジマス ]]></description>
+            <link>https://idolmaster-official.jp/news/01_20485.html</link>
+            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20485.html</guid>
+            <pubDate>Tue, 08 Dec 2026 11:30:00 GMT</pubDate>
+            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/002/2026/12/VtAi7n0WrabDhAV5XY4ioI8K58HtenmS.jpeg" length="0" type="image/jpeg"/>
+        </item>
         <item>
             <title><![CDATA[【ミリシタ10thLIVE】「THE IDOLM@STER MILLION LIVE! 10th ANNIVERSARY THANKS TO YOU THEATER DAYS」イベントサイト公開！＆アソビストアプレミアム会員先行が本日よりスタート！]]></title>
             <description><![CDATA[#ミリオンライブ #ミリシタ10thLIVE]]></description>
@@ -209,20 +217,20 @@
             <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/013/2026/10/vv4gc1FxgUlK4xaJAfEtdzvFIbVzuf82.jpeg" length="0" type="image/jpeg"/>
         </item>
         <item>
-            <title><![CDATA[【765】Miki Hoshii's 3rd Overseas Live "THE FUTURE SPOTLIGHT" Comes to Comic Frontier!]]></title>
-            <description><![CDATA[#Comifuro23 #MIKI_Comifuro_LIVE]]></description>
-            <link>https://idolmaster-official.jp/news/01_20140.html</link>
-            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20140.html</guid>
-            <pubDate>Tue, 13 Oct 2026 10:00:00 GMT</pubDate>
-            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/011/2026/10/oXK3X7pWoICmijDo7X5IPOPxcjj1tcfr.jpeg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
             <title><![CDATA[【765】「Comic Frontier」出演記念！星井美希海外ライブ第3弾「THE FUTURE SPOTLIGHT」in Comic Frontier 開催決定！！！]]></title>
             <description><![CDATA[#Comifuro23 #MIKI_Comifuro_LIVE]]></description>
             <link>https://idolmaster-official.jp/news/01_20133.html</link>
             <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20133.html</guid>
             <pubDate>Tue, 13 Oct 2026 10:00:00 GMT</pubDate>
             <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/011/2026/10/XDTrLfWMenmxt2gTl9C0O3XHfhNDdmlc.jpeg" length="0" type="image/jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[【765】Miki Hoshii's 3rd Overseas Live "THE FUTURE SPOTLIGHT" Comes to Comic Frontier!]]></title>
+            <description><![CDATA[#Comifuro23 #MIKI_Comifuro_LIVE]]></description>
+            <link>https://idolmaster-official.jp/news/01_20140.html</link>
+            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20140.html</guid>
+            <pubDate>Tue, 13 Oct 2026 10:00:00 GMT</pubDate>
+            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/011/2026/10/oXK3X7pWoICmijDo7X5IPOPxcjj1tcfr.jpeg" length="0" type="image/jpeg"/>
         </item>
         <item>
             <title><![CDATA[【アイマス20周年イヤー】東京都町田市のロコ「ふたマス!!!!!!」グッズセット　ふるさと納税返礼品＜2026年分＞がスタート🕊💛]]></title>
@@ -321,20 +329,20 @@
             <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/017/2026/09/z6vNEH8cIFVoAvBHN4IDorjAMvRxaXvz.jpeg" length="0" type="image/jpeg"/>
         </item>
         <item>
-            <title><![CDATA[【765】アイドルマスター 765PRO ALLSTARS bilibili公式デジタルカードコレクション発売決定！]]></title>
-            <description><![CDATA[#アイドルマスター#アイマス]]></description>
-            <link>https://idolmaster-official.jp/news/01_19925.html</link>
-            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_19925.html</guid>
-            <pubDate>Sun, 20 Sep 2026 10:00:00 GMT</pubDate>
-            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/020/2026/09/Et2F9K1YA3Pd09c8hlFVNSzKzcp8omBM.jpeg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
             <title><![CDATA[【765】偶像大师 765PRO ALLSTARS bilibili官方收藏集正式推出！]]></title>
             <description><![CDATA[#偶像大师 #アイマス #アイドルマスター]]></description>
             <link>https://idolmaster-official.jp/news/01_19921.html</link>
             <guid isPermaLink="true">https://idolmaster-official.jp/news/01_19921.html</guid>
             <pubDate>Sun, 20 Sep 2026 10:00:00 GMT</pubDate>
             <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/020/2026/09/bkji6wgfBNi14tE9SnZkMTMS7WtVPlF4.jpeg" length="0" type="image/jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[【765】アイドルマスター 765PRO ALLSTARS bilibili公式デジタルカードコレクション発売決定！]]></title>
+            <description><![CDATA[#アイドルマスター#アイマス]]></description>
+            <link>https://idolmaster-official.jp/news/01_19925.html</link>
+            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_19925.html</guid>
+            <pubDate>Sun, 20 Sep 2026 10:00:00 GMT</pubDate>
+            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/020/2026/09/Et2F9K1YA3Pd09c8hlFVNSzKzcp8omBM.jpeg" length="0" type="image/jpeg"/>
         </item>
         <item>
             <title><![CDATA[【765】菊地 真・萩原雪歩の「ちびぐるみ」がおなまえ入りポーチとセットでプレミアムバンダイに登場！]]></title>
@@ -399,14 +407,6 @@
             <guid isPermaLink="true">https://idolmaster-official.jp/news/01_19872.html</guid>
             <pubDate>Wed, 16 Sep 2026 03:20:00 GMT</pubDate>
             <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/012/2026/09/aa48u6E56tVDYxJUDpbS8pHm2nJMRJqG.jpeg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[【ラジオ】「IM＠S RADIO」次回放送は9月29日(火)20時～ゲスト神原 大地さん！]]></title>
-            <description><![CDATA[#アイマスch #ラジマス]]></description>
-            <link>https://idolmaster-official.jp/news/01_19845.html</link>
-            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_19845.html</guid>
-            <pubDate>Tue, 15 Sep 2026 13:20:00 GMT</pubDate>
-            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/002/2026/09/CntQHiSL03NihxEzqGdhku36IqsDMLn8.jpeg" length="0" type="image/jpeg"/>
         </item>
     </channel>
 </rss>
