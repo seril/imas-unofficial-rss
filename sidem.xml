@@ -4,10 +4,34 @@
         <description><![CDATA[アイマスポータルのニュースをRSSで提供している非公式サイトです。]]></description>
         <link>https://idolmaster-official.jp/news</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Thu, 10 Dec 2026 21:59:34 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 11 Dec 2026 16:05:29 GMT</lastBuildDate>
         <atom:link href="https://raw.githubusercontent.com/ogatomo21/idolmaster-unofficial-rss/refs/heads/rss/sidem.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Thu, 10 Dec 2026 21:59:34 GMT</pubDate>
+        <pubDate>Fri, 11 Dec 2026 16:05:29 GMT</pubDate>
         <language><![CDATA[ja]]></language>
+        <item>
+            <title><![CDATA[【SideM】「THE IDOLM@STER SideM ～P@SSION CHALLENGE We are 315！～ MONTHLY THEME SONG 15」CD情報！]]></title>
+            <description><![CDATA[#SideM #315ソング]]></description>
+            <link>https://idolmaster-official.jp/news/01_20594.html</link>
+            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20594.html</guid>
+            <pubDate>Fri, 11 Dec 2026 07:00:00 GMT</pubDate>
+            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/017/2026/12/Z2JHUVyk3j02PPNwHOO5gVn3dIxy2RTS.jpeg" length="0" type="image/jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[【SideM】ようこそ長野へ！「ながます」コラボは12月18日(金)より開催！]]></title>
+            <description><![CDATA[#SideM #ながます]]></description>
+            <link>https://idolmaster-official.jp/news/01_20593.html</link>
+            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20593.html</guid>
+            <pubDate>Fri, 11 Dec 2026 03:30:00 GMT</pubDate>
+            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/1002/2026/12/3zIucizipt5eK2fEsf8dqzGp6a0NQGup.jpeg" length="0" type="image/jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[ 【SideM】「Mフェス2026 in Winter Wonderland × 315!!!SHOP」オリジナルグッズがASOBI STOREにて販売開始！]]></title>
+            <description><![CDATA[#SideM]]></description>
+            <link>https://idolmaster-official.jp/news/01_20589.html</link>
+            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20589.html</guid>
+            <pubDate>Fri, 11 Dec 2026 02:00:00 GMT</pubDate>
+            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/017/2026/12/2SpT3nb1fRC12uXGipYZiZIJNzVSQQ34.jpeg" length="0" type="image/jpeg"/>
+        </item>
         <item>
             <title><![CDATA[【SideM】全アイドルがほわぬいになって2026年12月12日(土)よりクレーンゲームに登場予定！]]></title>
             <description><![CDATA[#SideM]]></description>
@@ -383,30 +407,6 @@
             <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20160.html</guid>
             <pubDate>Fri, 06 Nov 2026 03:00:00 GMT</pubDate>
             <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/1002/2026/11/vSKZ7PClRWowA1khkDV7ezVzKi3SCJg8.jpeg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[【SideM】新たなバースデー記念グッズ「THE IDOLM@STER SideM 315 Celebration Bouquet」発売決定！本日11月5日(木)18:00より2月にお誕生日を迎えるアイドルたちのバースデー記念グッズが受注開始！]]></title>
-            <description><![CDATA[#SideM #アソビストア]]></description>
-            <link>https://idolmaster-official.jp/news/01_20232.html</link>
-            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20232.html</guid>
-            <pubDate>Thu, 05 Nov 2026 09:00:00 GMT</pubDate>
-            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/013/2026/11/KCV5vhwTbn0BASC0TS2WzG0fl4d1sMrL.jpeg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[【SideMプロミ2027】「THE IDOLM@STER SideM PRODUCER MEETING ～AJewelholIc!!!～」 本日12:00よりアソビストアプレミアム会員2次先行のお申し込み受付開始！]]></title>
-            <description><![CDATA[#SideM #SideMプロミ2027]]></description>
-            <link>https://idolmaster-official.jp/news/01_20266.html</link>
-            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20266.html</guid>
-            <pubDate>Thu, 05 Nov 2026 03:00:00 GMT</pubDate>
-            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/009/2026/11/NM7cldmCklLfj3nW7bFQApAEOwzjvZFr.jpeg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[【SideM】全アイドルがほわぬいになって2026年10月31日(土)よりクレーンゲームに登場予定！]]></title>
-            <description><![CDATA[#SideM]]></description>
-            <link>https://idolmaster-official.jp/news/01_20221.html</link>
-            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20221.html</guid>
-            <pubDate>Thu, 29 Oct 2026 06:00:00 GMT</pubDate>
-            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/017/2026/10/JFekY8xQbBa33ibAcrLgmMRhoDktNC2F.jpeg" length="0" type="image/jpeg"/>
         </item>
     </channel>
 </rss>
