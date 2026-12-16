@@ -4,10 +4,26 @@
         <description><![CDATA[アイマスポータルのニュースをRSSで提供している非公式サイトです。]]></description>
         <link>https://idolmaster-official.jp/news</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Tue, 15 Dec 2026 20:00:36 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 16 Dec 2026 12:04:59 GMT</lastBuildDate>
         <atom:link href="https://raw.githubusercontent.com/ogatomo21/idolmaster-unofficial-rss/refs/heads/rss/millionlive.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Tue, 15 Dec 2026 20:00:36 GMT</pubDate>
+        <pubDate>Wed, 16 Dec 2026 12:04:59 GMT</pubDate>
         <language><![CDATA[ja]]></language>
+        <item>
+            <title><![CDATA[【ミリオン】「THE IDOLM@STER MILLION X-STREAM THEATER」シリーズCD  ドラマパート企画「ラジオ#プレイリスト」のお便り募集！【～12/23まで】]]></title>
+            <description><![CDATA[#ミリオンライブ]]></description>
+            <link>https://idolmaster-official.jp/news/01_20565.html</link>
+            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20565.html</guid>
+            <pubDate>Wed, 16 Dec 2026 09:00:00 GMT</pubDate>
+            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/017/2026/11/B3kzJ5LcTYN3JCpGxfSiEFv259mGFO4T.jpeg" length="0" type="image/jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[【ミリシタ】期間限定イベント「プラチナスターツアービンゴ～Gradation～」を開催中！]]></title>
+            <description><![CDATA[#ミリシタ]]></description>
+            <link>https://idolmaster-official.jp/news/01_20610.html</link>
+            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20610.html</guid>
+            <pubDate>Wed, 16 Dec 2026 06:00:00 GMT</pubDate>
+            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/1001/2026/12/Q7Q6r201AaVGnHOQSlEKqepVsxwuNaHg.jpeg" length="0" type="image/jpeg"/>
+        </item>
         <item>
             <title><![CDATA[【スタマス】Steam版がお買い得！「アイドルマスター スターリットシーズン」Steamセール実施のお知らせ]]></title>
             <description><![CDATA[#スタマス　#スターリットシーズン]]></description>
@@ -49,20 +65,20 @@
             <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/021/2026/12/eUhC2Ac0uUkwP5NULNFkdcbXZ5Hxg2hE.jpeg" length="0" type="image/jpeg"/>
         </item>
         <item>
-            <title><![CDATA[【ミリオンライブ】『9.5周年記念！ みんなでHop-Step-10th！ミリシタ生配信！ 』お知らせまとめ]]></title>
-            <description><![CDATA[#ミリシタ　#ミリオンライブ　]]></description>
-            <link>https://idolmaster-official.jp/news/01_20194.html</link>
-            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20194.html</guid>
-            <pubDate>Mon, 07 Dec 2026 12:00:00 GMT</pubDate>
-            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/002/2026/12/H8WPFQfs4P91GdBJIRKACD40lxGsc8bY.jpeg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
             <title><![CDATA[【ミリシタ】9.5周年記念「ASOBI STOREでJewel★Party！キャンペーン」開催！]]></title>
             <description><![CDATA[#ミリシタ #アソビストア #WEBSTORE #ジュエルを買うならアソビストア ]]></description>
             <link>https://idolmaster-official.jp/news/01_20527.html</link>
             <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20527.html</guid>
             <pubDate>Mon, 07 Dec 2026 12:00:00 GMT</pubDate>
             <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/011/2026/12/vISoRtDi2b5XY1Mct24EbjbLr3hKXOiw.jpeg" length="0" type="image/jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[【ミリオンライブ】『9.5周年記念！ みんなでHop-Step-10th！ミリシタ生配信！ 』お知らせまとめ]]></title>
+            <description><![CDATA[#ミリシタ　#ミリオンライブ　]]></description>
+            <link>https://idolmaster-official.jp/news/01_20194.html</link>
+            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20194.html</guid>
+            <pubDate>Mon, 07 Dec 2026 12:00:00 GMT</pubDate>
+            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/002/2026/12/H8WPFQfs4P91GdBJIRKACD40lxGsc8bY.jpeg" length="0" type="image/jpeg"/>
         </item>
         <item>
             <title><![CDATA[【ミリオンライブ】『9.5周年記念！ みんなでHop-Step-10th！ミリシタ生配信！ 』放送記念！サイン入り描き下ろしイラスト色紙プレゼントキャンペーン実施中！]]></title>
@@ -391,22 +407,6 @@
             <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20267.html</guid>
             <pubDate>Thu, 05 Nov 2026 09:00:00 GMT</pubDate>
             <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/017/2026/10/6HDIv5ncd12cMlbvY4V74xxBsqUWuevM.jpeg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[【ミリオン】「アイドルマスター ミリオンライブ！」より、ふわふわなうさぎ姿が愛らしいぬいぐるみシリーズ『たぴぴょん』の発売が決定🐰💓]]></title>
-            <description><![CDATA[#ミリオンライブ]]></description>
-            <link>https://idolmaster-official.jp/news/01_20205.html</link>
-            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20205.html</guid>
-            <pubDate>Wed, 04 Nov 2026 03:05:00 GMT</pubDate>
-            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/023/2026/10/Jg4wZmc7SFXT5JFs2GhG3JmnWUTXNtbn.jpeg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[【ミリオン】「DMMスクラッチ」にて新規描き下ろしイラストを使用したオンラインくじが販売開始✨]]></title>
-            <description><![CDATA[#ミリオンライブ]]></description>
-            <link>https://idolmaster-official.jp/news/01_20186.html</link>
-            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20186.html</guid>
-            <pubDate>Mon, 02 Nov 2026 09:00:00 GMT</pubDate>
-            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/023/2026/10/pshNaLckNqcshNq7kTRD6yKNvc3uUH79.jpeg" length="0" type="image/jpeg"/>
         </item>
     </channel>
 </rss>

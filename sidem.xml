@@ -4,10 +4,18 @@
         <description><![CDATA[アイマスポータルのニュースをRSSで提供している非公式サイトです。]]></description>
         <link>https://idolmaster-official.jp/news</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Tue, 15 Dec 2026 20:00:36 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 16 Dec 2026 12:04:59 GMT</lastBuildDate>
         <atom:link href="https://raw.githubusercontent.com/ogatomo21/idolmaster-unofficial-rss/refs/heads/rss/sidem.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Tue, 15 Dec 2026 20:00:36 GMT</pubDate>
+        <pubDate>Wed, 16 Dec 2026 12:04:59 GMT</pubDate>
         <language><![CDATA[ja]]></language>
+        <item>
+            <title><![CDATA[【SideM】Legendersが式場のブライダルイメージモデルに就任！ソロフォトウエディングとのコラボ企画第2弾「Shining Moments Produced by Legenders」予約受付中！ ]]></title>
+            <description><![CDATA[#SideM]]></description>
+            <link>https://idolmaster-official.jp/news/01_20631.html</link>
+            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20631.html</guid>
+            <pubDate>Wed, 16 Dec 2026 03:30:00 GMT</pubDate>
+            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/1002/2026/12/0nt1YPU5sxskcdOakK5LeaP8rjDgLkkR.jpeg" length="0" type="image/jpeg"/>
+        </item>
         <item>
             <title><![CDATA[【SideM】「THE IDOLM@STER SideM ～What's it taste like?～ Sweet」CD情報！]]></title>
             <description><![CDATA[#SideM #315ソング]]></description>
@@ -399,14 +407,6 @@
             <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20301.html</guid>
             <pubDate>Mon, 09 Nov 2026 09:00:00 GMT</pubDate>
             <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/009/2026/11/xY2dm78J7iWCv0yTy4xcbDmEuY9b11no.jpeg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[【Updated: Dec. 10】【For Overseas Producers】THE IDOLM@STER Series End of Year Livestream／"아이돌마스터" 시리즈 연말 라이브 스트리밍／《偶像大師》系列年末直播]]></title>
-            <description><![CDATA[#IMASYearEndStream2026]]></description>
-            <link>https://idolmaster-official.jp/news/01_20240.html</link>
-            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20240.html</guid>
-            <pubDate>Fri, 06 Nov 2026 10:01:00 GMT</pubDate>
-            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/002/2026/11/lnvvfOxsB7J2vvY7exOHaVXRPSt7QD45.jpeg" length="0" type="image/jpeg"/>
         </item>
     </channel>
 </rss>
