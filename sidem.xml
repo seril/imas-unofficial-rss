@@ -4,10 +4,18 @@
         <description><![CDATA[アイマスポータルのニュースをRSSで提供している非公式サイトです。]]></description>
         <link>https://idolmaster-official.jp/news</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Wed, 16 Dec 2026 22:02:43 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 17 Dec 2026 06:53:30 GMT</lastBuildDate>
         <atom:link href="https://raw.githubusercontent.com/ogatomo21/idolmaster-unofficial-rss/refs/heads/rss/sidem.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Wed, 16 Dec 2026 22:02:43 GMT</pubDate>
+        <pubDate>Thu, 17 Dec 2026 06:53:30 GMT</pubDate>
         <language><![CDATA[ja]]></language>
+        <item>
+            <title><![CDATA[【SideMプロミ2027】「THE IDOLM@STER SideM PRODUCER MEETING ～AJewelholIc!!!～」本日12:00よりアソビストア一般会員先行のお申し込み受付開始！]]></title>
+            <description><![CDATA[#SideM #SideMプロミ2027]]></description>
+            <link>https://idolmaster-official.jp/news/01_20624.html</link>
+            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20624.html</guid>
+            <pubDate>Thu, 17 Dec 2026 03:00:00 GMT</pubDate>
+            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/009/2026/12/UNfZ4jhCFOhpVmEZp9aR28z5FSfeUTbD.jpeg" length="0" type="image/jpeg"/>
+        </item>
         <item>
             <title><![CDATA[【SideM】Legendersが式場のブライダルイメージモデルに就任！ソロフォトウエディングとのコラボ企画第2弾「Shining Moments Produced by Legenders」予約受付中！ ]]></title>
             <description><![CDATA[#SideM]]></description>
@@ -399,14 +407,6 @@
             <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20320.html</guid>
             <pubDate>Tue, 10 Nov 2026 03:01:00 GMT</pubDate>
             <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/1002/2026/11/2sgUyE8Lg4Ih9IJeb5rXLAAsSRDzm5Lz.jpeg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[【SideMF@NFES】 ～Wanna step in～イベント公式グッズ 本日より追加直前販売スタート！]]></title>
-            <description><![CDATA[#SideM #SideMFANFES_WSI]]></description>
-            <link>https://idolmaster-official.jp/news/01_20301.html</link>
-            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20301.html</guid>
-            <pubDate>Mon, 09 Nov 2026 09:00:00 GMT</pubDate>
-            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/009/2026/11/xY2dm78J7iWCv0yTy4xcbDmEuY9b11no.jpeg" length="0" type="image/jpeg"/>
         </item>
     </channel>
 </rss>

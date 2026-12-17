@@ -4,10 +4,26 @@
         <description><![CDATA[アイマスポータルのニュースをRSSで提供している非公式サイトです。]]></description>
         <link>https://idolmaster-official.jp/news</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Wed, 16 Dec 2026 22:02:43 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 17 Dec 2026 06:53:30 GMT</lastBuildDate>
         <atom:link href="https://raw.githubusercontent.com/ogatomo21/idolmaster-unofficial-rss/refs/heads/rss/all.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Wed, 16 Dec 2026 22:02:43 GMT</pubDate>
+        <pubDate>Thu, 17 Dec 2026 06:53:30 GMT</pubDate>
         <language><![CDATA[ja]]></language>
+        <item>
+            <title><![CDATA[【SideMプロミ2027】「THE IDOLM@STER SideM PRODUCER MEETING ～AJewelholIc!!!～」本日12:00よりアソビストア一般会員先行のお申し込み受付開始！]]></title>
+            <description><![CDATA[#SideM #SideMプロミ2027]]></description>
+            <link>https://idolmaster-official.jp/news/01_20624.html</link>
+            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20624.html</guid>
+            <pubDate>Thu, 17 Dec 2026 03:00:00 GMT</pubDate>
+            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/009/2026/12/UNfZ4jhCFOhpVmEZp9aR28z5FSfeUTbD.jpeg" length="0" type="image/jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[【シンデレラ】「THE IDOLM@STER CINDERELLA GIRLS 15th ANNIVERSARY ORCHESTRA CONCERT ～ シンデレラの演奏会 ～」現地チケットの一般販売（先着）＆公式リセールの実施が決定！受付は12月19日(土)よりスタート！]]></title>
+            <description><![CDATA[#デレマスオーケストラ]]></description>
+            <link>https://idolmaster-official.jp/news/01_20397.html</link>
+            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20397.html</guid>
+            <pubDate>Thu, 17 Dec 2026 03:00:00 GMT</pubDate>
+            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/021/2026/12/GyUbI34We2zCqxcyVameqWjWmfIaKRRF.jpeg" length="0" type="image/jpeg"/>
+        </item>
         <item>
             <title><![CDATA[【シンデレラ】よこはまコスモワールド・YOKOHAMA AIR CABIN 2026コラボ　事後通販開始！]]></title>
             <description><![CDATA[#デレマス]]></description>
@@ -353,20 +369,20 @@
             <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/011/2026/12/Istu2yiwzvg1myokwueVdEDOuySWaKV6.jpeg" length="0" type="image/jpeg"/>
         </item>
         <item>
-            <title><![CDATA[【 #ヴイアラ 】レトラ バースデー記念グッズセットの受注は本日12/6(日)まで！！実物写真も公開中！]]></title>
-            <description><![CDATA[ #レトラ誕生祭2026]]></description>
-            <link>https://idolmaster-official.jp/news/01_20514.html</link>
-            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20514.html</guid>
-            <pubDate>Sun, 06 Dec 2026 09:00:00 GMT</pubDate>
-            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/009/2026/11/tHAovXyyTdRksH9Xx7JwIriNcbeeMrlD.jpeg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
             <title><![CDATA[【本日まで！】CINDERELLA GIRLS × MILLION LIVE! CLASH M@TCH!!公式グッズ事前二次販売は本日12/6まで！！]]></title>
             <description><![CDATA[#デレミリ合同ライブ #カードフォリオ]]></description>
             <link>https://idolmaster-official.jp/news/01_20535.html</link>
             <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20535.html</guid>
             <pubDate>Sun, 06 Dec 2026 09:00:00 GMT</pubDate>
             <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/015/2026/12/CmOeoCZo8gbNMfcXW6Qm3w8nwygtSiYl.jpeg" length="0" type="image/jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[【 #ヴイアラ 】レトラ バースデー記念グッズセットの受注は本日12/6(日)まで！！実物写真も公開中！]]></title>
+            <description><![CDATA[ #レトラ誕生祭2026]]></description>
+            <link>https://idolmaster-official.jp/news/01_20514.html</link>
+            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20514.html</guid>
+            <pubDate>Sun, 06 Dec 2026 09:00:00 GMT</pubDate>
+            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/009/2026/11/tHAovXyyTdRksH9Xx7JwIriNcbeeMrlD.jpeg" length="0" type="image/jpeg"/>
         </item>
         <item>
             <title><![CDATA[明日まで！ 【SideMF@NFES】「劇場版 アイドルマスター SideM F＠NTASTIC BATTLE FES ～Who goes first～」公開記念グッズの受注は12月6日まで！]]></title>
@@ -391,22 +407,6 @@
             <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20521.html</guid>
             <pubDate>Sat, 05 Dec 2026 02:00:00 GMT</pubDate>
             <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/011/2026/12/42pOfQqoEtUh1TKgb1TQaQTnNhgHfK4P.jpeg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[【765】【シンデレラ】12月12・13日大阪・オリックス劇場にて開催される「xR LIVE REVIVAL」　会場物販情報公開！現地チケット締切は明日まで！]]></title>
-            <description><![CDATA[#アイマスxR_REVIVAL #はんげつ_REVIVAL #トイボ公演_もういっかい]]></description>
-            <link>https://idolmaster-official.jp/news/01_20523.html</link>
-            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20523.html</guid>
-            <pubDate>Fri, 04 Dec 2026 10:00:00 GMT</pubDate>
-            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/010/2026/12/jZpuOjMcE7wxB2iybbt8oKL5SCU2vPsi.jpeg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[【REFRAC7IONS】配信チケットご購入者限定！キャスト生出演オーディオコメンタリー付きアーカイブ同時視聴会の開催が決定！！]]></title>
-            <description><![CDATA[#シャニマス_リフラクションズライブ #シャニマス #シャイニーカラーズ]]></description>
-            <link>https://idolmaster-official.jp/news/01_20432.html</link>
-            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20432.html</guid>
-            <pubDate>Fri, 04 Dec 2026 09:01:00 GMT</pubDate>
-            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/013/2026/12/obxKERuUyqp8m4UyW7X1XOEJY6e2fkao.jpeg" length="0" type="image/jpeg"/>
         </item>
     </channel>
 </rss>
