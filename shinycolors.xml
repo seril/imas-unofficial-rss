@@ -4,10 +4,26 @@
         <description><![CDATA[アイマスポータルのニュースをRSSで提供している非公式サイトです。]]></description>
         <link>https://idolmaster-official.jp/news</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Thu, 17 Dec 2026 17:04:41 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 18 Dec 2026 06:15:23 GMT</lastBuildDate>
         <atom:link href="https://raw.githubusercontent.com/ogatomo21/idolmaster-unofficial-rss/refs/heads/rss/shinycolors.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Thu, 17 Dec 2026 17:04:41 GMT</pubDate>
+        <pubDate>Fri, 18 Dec 2026 06:15:23 GMT</pubDate>
         <language><![CDATA[ja]]></language>
+        <item>
+            <title><![CDATA[「THE IDOLM@STER SHINY COLORS Song for Prism」PJ: REFRAC7IONS ジャケットアイテムコレクション通販実施決定！]]></title>
+            <description><![CDATA[#シャニマス #シャイニーカラーズ]]></description>
+            <link>https://idolmaster-official.jp/news/01_20628.html</link>
+            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20628.html</guid>
+            <pubDate>Fri, 18 Dec 2026 03:02:00 GMT</pubDate>
+            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/019/2026/12/kWWjZUKOil5ODbWPguoq551lO6JhTY4e.jpeg" length="0" type="image/jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[【SideMシャニマス対バンライブ】「THE IDOLM@STER SideM × SHINY COLORS SPARKLE SHOWDOWN」一般会員先行は2027年1月24日(日)まで！]]></title>
+            <description><![CDATA[#SideMシャニマス対バンライブ #SideM  #シャニマス]]></description>
+            <link>https://idolmaster-official.jp/news/01_20582.html</link>
+            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20582.html</guid>
+            <pubDate>Fri, 18 Dec 2026 03:00:00 GMT</pubDate>
+            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/013/2026/12/dYN19eVeU1bDXzuItiD4X1jJ0veny63A.jpeg" length="0" type="image/jpeg"/>
+        </item>
         <item>
             <title><![CDATA[【シャニマス】【12月18日(金)より】「アイドルフォトパネル」に新柄が登場！同日よりアイドルマスター オフィシャルショップ各店にて取り扱い予定♪]]></title>
             <description><![CDATA[#シャニマス #シャイニーカラーズ]]></description>
@@ -391,22 +407,6 @@
             <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20261.html</guid>
             <pubDate>Mon, 02 Nov 2026 11:00:00 GMT</pubDate>
             <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/006/2026/10/cKymuH4Wcz0uZyVyuuiqOksJpN2Bt4YN.jpeg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[【シャニマス】８番らーめん×『アイドルマスター シャイニーカラーズ』コラボ限定パッケージの「８番箱らーめん３個セット」を受注限定で販売中！]]></title>
-            <description><![CDATA[#シャニマス #シャイニーカラーズ]]></description>
-            <link>https://idolmaster-official.jp/news/01_20271.html</link>
-            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20271.html</guid>
-            <pubDate>Mon, 02 Nov 2026 08:00:00 GMT</pubDate>
-            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/023/2026/11/mdXbKb3voaIiCSbzJkYZMiwCFKzwzWoO.jpeg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[【シャニマス】アルストロメリア×五島軒 クリスマスオードブルが10/30(金)より予約受付中！]]></title>
-            <description><![CDATA[#シャニマス]]></description>
-            <link>https://idolmaster-official.jp/news/01_20268.html</link>
-            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20268.html</guid>
-            <pubDate>Mon, 02 Nov 2026 05:00:00 GMT</pubDate>
-            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/014/2026/11/g4VYbH53Iy3LPtu8kT0dcNFSCG4PTsId.jpeg" length="0" type="image/jpeg"/>
         </item>
     </channel>
 </rss>
