@@ -4,10 +4,26 @@
         <description><![CDATA[アイマスポータルのニュースをRSSで提供している非公式サイトです。]]></description>
         <link>https://idolmaster-official.jp/news</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Fri, 18 Dec 2026 06:15:23 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 18 Dec 2026 16:37:23 GMT</lastBuildDate>
         <atom:link href="https://raw.githubusercontent.com/ogatomo21/idolmaster-unofficial-rss/refs/heads/rss/millionlive.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Fri, 18 Dec 2026 06:15:23 GMT</pubDate>
+        <pubDate>Fri, 18 Dec 2026 16:37:23 GMT</pubDate>
         <language><![CDATA[ja]]></language>
+        <item>
+            <title><![CDATA[【デレミリ合同ライブ】「THE IDOLM@STER CINDERELLA GIRLS × MILLION LIVE! CLASH M@TCH!!」第3回は「れいともラジオ」♪アイドルへのおたよりを募集中！]]></title>
+            <description><![CDATA[#デレミリ合同ライブ #フレあかラジオ #よしちづラジオ #れいともラジオ]]></description>
+            <link>https://idolmaster-official.jp/news/01_20655.html</link>
+            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20655.html</guid>
+            <pubDate>Fri, 18 Dec 2026 10:00:00 GMT</pubDate>
+            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/021/2026/12/mZhbQkIez2J2ZIMUete6aN6Nu3LQ6sTX.jpeg" length="0" type="image/jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[★今週末まで★【デレミリ合同ライブ】「CINDERELLA GIRLS × MILLION LIVE! CLASH M@TCH!!」オリジナルのぼりプロデュース権の購入エントリー＆デザイン提出は今週末12月20日(日)23:59まで！！！]]></title>
+            <description><![CDATA[#デレミリ合同ライブ]]></description>
+            <link>https://idolmaster-official.jp/news/01_20638.html</link>
+            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20638.html</guid>
+            <pubDate>Fri, 18 Dec 2026 09:01:00 GMT</pubDate>
+            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/021/2026/12/NCZckkAfA0hh9opxzcyfPNKVvzPbCpsx.jpeg" length="0" type="image/jpeg"/>
+        </item>
         <item>
             <title><![CDATA[【ミリオン】「THE IDOLM@STER MILLION X-STREAM THEATER」シリーズCD  ドラマパート企画「ラジオ#プレイリスト」のお便り募集！【～12/23まで】]]></title>
             <description><![CDATA[#ミリオンライブ]]></description>
@@ -391,22 +407,6 @@
             <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20294.html</guid>
             <pubDate>Fri, 06 Nov 2026 08:01:00 GMT</pubDate>
             <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/019/2026/08/3T5BjT98HsZ3SIApKo1jTsZVTbs9FKxS.jpeg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[【ミリシタ】《SEASONAL SNAPSHOT》2月に向けて星井美希、島原エレナが登場！「バレンタイン」をイメージしたグッズが受注開始！！]]></title>
-            <description><![CDATA[#ミリオンシーズナル2月]]></description>
-            <link>https://idolmaster-official.jp/news/01_20297.html</link>
-            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20297.html</guid>
-            <pubDate>Thu, 05 Nov 2026 09:05:00 GMT</pubDate>
-            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/009/2026/11/kC3x5eRxrUdfeJinx1AZkhq2H3FfeN52.jpeg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[《明日11/6(金)から！》【ミリオン】「ARC-FLAGS POP UP CORNER」開催✨]]></title>
-            <description><![CDATA[#ミリオンライブ]]></description>
-            <link>https://idolmaster-official.jp/news/01_20267.html</link>
-            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20267.html</guid>
-            <pubDate>Thu, 05 Nov 2026 09:00:00 GMT</pubDate>
-            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/017/2026/10/6HDIv5ncd12cMlbvY4V74xxBsqUWuevM.jpeg" length="0" type="image/jpeg"/>
         </item>
     </channel>
 </rss>

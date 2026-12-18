@@ -4,10 +4,26 @@
         <description><![CDATA[アイマスポータルのニュースをRSSで提供している非公式サイトです。]]></description>
         <link>https://idolmaster-official.jp/news</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Fri, 18 Dec 2026 06:15:23 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 18 Dec 2026 16:37:24 GMT</lastBuildDate>
         <atom:link href="https://raw.githubusercontent.com/ogatomo21/idolmaster-unofficial-rss/refs/heads/rss/shinycolors.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Fri, 18 Dec 2026 06:15:23 GMT</pubDate>
+        <pubDate>Fri, 18 Dec 2026 16:37:24 GMT</pubDate>
         <language><![CDATA[ja]]></language>
+        <item>
+            <title><![CDATA[【シャニマス】明日12/19(土)より、岩崎本舗にて「アンティーカ」コラボ角煮まんじゅうが発売決定！]]></title>
+            <description><![CDATA[#シャニマス]]></description>
+            <link>https://idolmaster-official.jp/news/01_20606.html</link>
+            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20606.html</guid>
+            <pubDate>Fri, 18 Dec 2026 09:00:00 GMT</pubDate>
+            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/014/2026/12/QwikJQtveOfGWx00T5Y7uQiHeR2XNjUz.jpeg" length="0" type="image/jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[【REFRAC7IONS】「shiny, the first REFRAC7IONS " Still blue "」いよいよ明日から開催！一部イベントグッズの追加販売がスタート！配信チケットも販売中！]]></title>
+            <description><![CDATA[#シャニマス_リフラクションズライブ #シャニマス #シャイニーカラーズ]]></description>
+            <link>https://idolmaster-official.jp/news/01_20496.html</link>
+            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20496.html</guid>
+            <pubDate>Fri, 18 Dec 2026 08:00:00 GMT</pubDate>
+            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/021/2026/12/WcCaJRkjmjATk0zZjvc2b2e5ska06ICr.jpeg" length="0" type="image/jpeg"/>
+        </item>
         <item>
             <title><![CDATA[「THE IDOLM@STER SHINY COLORS Song for Prism」PJ: REFRAC7IONS ジャケットアイテムコレクション通販実施決定！]]></title>
             <description><![CDATA[#シャニマス #シャイニーカラーズ]]></description>
@@ -391,22 +407,6 @@
             <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20282.html</guid>
             <pubDate>Thu, 05 Nov 2026 06:15:00 GMT</pubDate>
             <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/013/2026/11/r2Y1BoWP3bISVFlNxpoSEo3bEL8q05O5.jpeg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[【シャニマス】[サマーアイドル2022]のイラストをもとに、園田智代子のプライズフィギュアが2027年5月よりクレーンゲームに再登場！]]></title>
-            <description><![CDATA[#シャニマス #シャイニーカラーズ]]></description>
-            <link>https://idolmaster-official.jp/news/01_20207.html</link>
-            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20207.html</guid>
-            <pubDate>Wed, 04 Nov 2026 03:00:00 GMT</pubDate>
-            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/019/2026/11/pbfCVzLxpEfoA06xfzWMMvdY1MSIXP8E.jpeg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[【シャニソン】「#シャニソン3周年アート」X投稿キャンペーン開催！]]></title>
-            <description><![CDATA[#シャニソン]]></description>
-            <link>https://idolmaster-official.jp/news/01_20261.html</link>
-            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20261.html</guid>
-            <pubDate>Mon, 02 Nov 2026 11:00:00 GMT</pubDate>
-            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/006/2026/10/cKymuH4Wcz0uZyVyuuiqOksJpN2Bt4YN.jpeg" length="0" type="image/jpeg"/>
         </item>
     </channel>
 </rss>
