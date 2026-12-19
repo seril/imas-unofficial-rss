@@ -4,10 +4,26 @@
         <description><![CDATA[アイマスポータルのニュースをRSSで提供している非公式サイトです。]]></description>
         <link>https://idolmaster-official.jp/news</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sat, 19 Dec 2026 11:36:39 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 19 Dec 2026 18:07:01 GMT</lastBuildDate>
         <atom:link href="https://raw.githubusercontent.com/ogatomo21/idolmaster-unofficial-rss/refs/heads/rss/shinycolors.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Sat, 19 Dec 2026 11:36:39 GMT</pubDate>
+        <pubDate>Sat, 19 Dec 2026 18:07:01 GMT</pubDate>
         <language><![CDATA[ja]]></language>
+        <item>
+            <title><![CDATA[【REFRAC7IONS】「shiny, the first REFRAC7IONS " Still blue "」DAY1 ご来場・ご視聴いただきありがとうございました！！本日のセットリスト＆告知内容まとめはこちら！]]></title>
+            <description><![CDATA[#シャニマス_リフラクションズライブ_day1 #シャニマス #シャイニーカラーズ]]></description>
+            <link>https://idolmaster-official.jp/news/01_20499.html</link>
+            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20499.html</guid>
+            <pubDate>Sat, 19 Dec 2026 12:10:00 GMT</pubDate>
+            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/015/2026/12/rvQLTwmB5XdJa2cOZI2I4NxSg36mCbbA.jpeg" length="0" type="image/jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[【SideMシャニマス対バンライブ】2027年1月15日 (金) 19:00～「アイドルマスター SideM × シャイニーカラーズ パッション！シャイニー！大激突！グッズもバチバチ！対バン生配信！」配信予定！]]></title>
+            <description><![CDATA[#SideMシャニマス対バンライブ #SideMシャニマス生配信]]></description>
+            <link>https://idolmaster-official.jp/news/01_20585.html</link>
+            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20585.html</guid>
+            <pubDate>Sat, 19 Dec 2026 12:00:00 GMT</pubDate>
+            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/002/2026/12/lmHqzEx4xG4di8Ruxdz1yOu0dmjA83E3.jpeg" length="0" type="image/jpeg"/>
+        </item>
         <item>
             <title><![CDATA[【シャニマス】明日12/19(土)より、岩崎本舗にて「アンティーカ」コラボ角煮まんじゅうが発売決定！]]></title>
             <description><![CDATA[#シャニマス]]></description>
@@ -77,7 +93,7 @@
             <description><![CDATA[#シャニソン]]></description>
             <link>https://idolmaster-official.jp/news/01_20584.html</link>
             <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20584.html</guid>
-            <pubDate>Mon, 14 Dec 2026 04:00:00 GMT</pubDate>
+            <pubDate>Sat, 19 Dec 2026 13:00:00 GMT</pubDate>
             <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/011/2026/12/YBej4jAF0mA6dzcz5IK0X5yEOFxjOifC.jpeg" length="0" type="image/jpeg"/>
         </item>
         <item>
@@ -391,22 +407,6 @@
             <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20112.html</guid>
             <pubDate>Fri, 06 Nov 2026 10:00:00 GMT</pubDate>
             <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/002/2026/11/iPd73aNVwm35k9x3YEqbBOzWMAfsKav7.jpeg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[【シャニマス】12月8日（火）より開催の「アイドルマスター シャイニーカラーズ」×JR東海旅マスキャンペーンの情報を解禁！]]></title>
-            <description><![CDATA[#シャニマス #シャイニーカラーズ]]></description>
-            <link>https://idolmaster-official.jp/news/01_20270.html</link>
-            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20270.html</guid>
-            <pubDate>Fri, 06 Nov 2026 08:05:00 GMT</pubDate>
-            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/019/2026/11/3Ey9ePT4nov2U2nVgc8pnzxkCMSQDapQ.jpeg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[【シャニマスオケ2027】「THE IDOLM@STER SHINY COLORS ORCHESTRA CONCERT -Radiant Chord-」公式グッズ事前販売が本日11月5日(木)よりスタート！！]]></title>
-            <description><![CDATA[#シャニマスオケ2027 #シャニマス #シャイニーカラーズ]]></description>
-            <link>https://idolmaster-official.jp/news/01_20282.html</link>
-            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20282.html</guid>
-            <pubDate>Thu, 05 Nov 2026 06:15:00 GMT</pubDate>
-            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/013/2026/11/r2Y1BoWP3bISVFlNxpoSEo3bEL8q05O5.jpeg" length="0" type="image/jpeg"/>
         </item>
     </channel>
 </rss>

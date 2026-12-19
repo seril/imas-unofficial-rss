@@ -4,10 +4,18 @@
         <description><![CDATA[アイマスポータルのニュースをRSSで提供している非公式サイトです。]]></description>
         <link>https://idolmaster-official.jp/news</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sat, 19 Dec 2026 11:36:40 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 19 Dec 2026 18:07:00 GMT</lastBuildDate>
         <atom:link href="https://raw.githubusercontent.com/ogatomo21/idolmaster-unofficial-rss/refs/heads/rss/sidem.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Sat, 19 Dec 2026 11:36:40 GMT</pubDate>
+        <pubDate>Sat, 19 Dec 2026 18:07:00 GMT</pubDate>
         <language><![CDATA[ja]]></language>
+        <item>
+            <title><![CDATA[【SideMシャニマス対バンライブ】2027年1月15日 (金) 19:00～「アイドルマスター SideM × シャイニーカラーズ パッション！シャイニー！大激突！グッズもバチバチ！対バン生配信！」配信予定！]]></title>
+            <description><![CDATA[#SideMシャニマス対バンライブ #SideMシャニマス生配信]]></description>
+            <link>https://idolmaster-official.jp/news/01_20585.html</link>
+            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20585.html</guid>
+            <pubDate>Sat, 19 Dec 2026 12:00:00 GMT</pubDate>
+            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/002/2026/12/lmHqzEx4xG4di8Ruxdz1yOu0dmjA83E3.jpeg" length="0" type="image/jpeg"/>
+        </item>
         <item>
             <title><![CDATA[【SideM】2027年1月5日（火)より開催！ 歌舞伎×彩　POP UP SHOP『紫彩三本桜』詳細情報解禁！🌸]]></title>
             <description><![CDATA[#SideM　#歌舞伎三一五]]></description>
@@ -399,14 +407,6 @@
             <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20354.html</guid>
             <pubDate>Fri, 13 Nov 2026 06:15:00 GMT</pubDate>
             <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/017/2026/11/34f3kH4VAof9RbmzbugMdh0jGRtcdTDc.jpeg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[【SideMシャニマス対バンライブ】「THE IDOLM@STER SideM × SHINY COLORS SPARKLE SHOWDOWN」追加出演者決定！本日よりアソビストアプレミアム会員2次先行受付スタート！]]></title>
-            <description><![CDATA[#SideMシャニマス対バンライブ #SideM  #シャニマス]]></description>
-            <link>https://idolmaster-official.jp/news/01_20255.html</link>
-            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20255.html</guid>
-            <pubDate>Thu, 12 Nov 2026 03:00:00 GMT</pubDate>
-            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/013/2026/11/tI1bvJJg8QYEdbD4bHxSnfjro7bRVe7t.jpeg" length="0" type="image/jpeg"/>
         </item>
     </channel>
 </rss>

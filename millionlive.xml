@@ -4,9 +4,9 @@
         <description><![CDATA[アイマスポータルのニュースをRSSで提供している非公式サイトです。]]></description>
         <link>https://idolmaster-official.jp/news</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sat, 19 Dec 2026 11:36:39 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 19 Dec 2026 18:07:00 GMT</lastBuildDate>
         <atom:link href="https://raw.githubusercontent.com/ogatomo21/idolmaster-unofficial-rss/refs/heads/rss/millionlive.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Sat, 19 Dec 2026 11:36:39 GMT</pubDate>
+        <pubDate>Sat, 19 Dec 2026 18:07:00 GMT</pubDate>
         <language><![CDATA[ja]]></language>
         <item>
             <title><![CDATA[【デレミリ合同ライブ】「THE IDOLM@STER CINDERELLA GIRLS × MILLION LIVE! CLASH M@TCH!!」第3回は「れいともラジオ」♪アイドルへのおたよりを募集中！]]></title>
@@ -73,6 +73,14 @@
             <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/023/2026/11/GIFp2oAAW4fywp11gTSqoPaIbwDi6kes.jpeg" length="0" type="image/jpeg"/>
         </item>
         <item>
+            <title><![CDATA[【ミリシタ10thLIVE】「THE IDOLM@STER MILLION LIVE! 10th ANNIVERSARY THANKS TO YOU THEATER DAYS」イベントサイト公開！＆アソビストアプレミアム会員先行が本日よりスタート！]]></title>
+            <description><![CDATA[#ミリオンライブ #ミリシタ10thLIVE]]></description>
+            <link>https://idolmaster-official.jp/news/01_20564.html</link>
+            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20564.html</guid>
+            <pubDate>Mon, 07 Dec 2026 12:00:00 GMT</pubDate>
+            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/021/2026/12/eUhC2Ac0uUkwP5NULNFkdcbXZ5Hxg2hE.jpeg" length="0" type="image/jpeg"/>
+        </item>
+        <item>
             <title><![CDATA[【ミリオンライブ】『9.5周年記念！ みんなでHop-Step-10th！ミリシタ生配信！ 』お知らせまとめ]]></title>
             <description><![CDATA[#ミリシタ　#ミリオンライブ　]]></description>
             <link>https://idolmaster-official.jp/news/01_20194.html</link>
@@ -87,14 +95,6 @@
             <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20527.html</guid>
             <pubDate>Mon, 07 Dec 2026 12:00:00 GMT</pubDate>
             <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/011/2026/12/vISoRtDi2b5XY1Mct24EbjbLr3hKXOiw.jpeg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[【ミリシタ10thLIVE】「THE IDOLM@STER MILLION LIVE! 10th ANNIVERSARY THANKS TO YOU THEATER DAYS」イベントサイト公開！＆アソビストアプレミアム会員先行が本日よりスタート！]]></title>
-            <description><![CDATA[#ミリオンライブ #ミリシタ10thLIVE]]></description>
-            <link>https://idolmaster-official.jp/news/01_20564.html</link>
-            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20564.html</guid>
-            <pubDate>Mon, 07 Dec 2026 12:00:00 GMT</pubDate>
-            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/021/2026/12/eUhC2Ac0uUkwP5NULNFkdcbXZ5Hxg2hE.jpeg" length="0" type="image/jpeg"/>
         </item>
         <item>
             <title><![CDATA[【ミリオンライブ】『9.5周年記念！ みんなでHop-Step-10th！ミリシタ生配信！ 』放送記念！サイン入り描き下ろしイラスト色紙プレゼントキャンペーン実施中！]]></title>
