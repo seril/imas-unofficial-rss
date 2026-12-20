@@ -4,10 +4,18 @@
         <description><![CDATA[アイマスポータルのニュースをRSSで提供している非公式サイトです。]]></description>
         <link>https://idolmaster-official.jp/news</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sun, 20 Dec 2026 05:55:01 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 20 Dec 2026 11:41:44 GMT</lastBuildDate>
         <atom:link href="https://raw.githubusercontent.com/ogatomo21/idolmaster-unofficial-rss/refs/heads/rss/cinderellagirls.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Sun, 20 Dec 2026 05:55:01 GMT</pubDate>
+        <pubDate>Sun, 20 Dec 2026 11:41:44 GMT</pubDate>
         <language><![CDATA[ja]]></language>
+        <item>
+            <title><![CDATA[★本日まで★【デレミリ合同ライブ】「CINDERELLA GIRLS × MILLION LIVE! CLASH M@TCH!!」オリジナルのぼりプロデュース権の購入エントリー＆デザイン提出は本日12月20日(日)23:59まで！！！]]></title>
+            <description><![CDATA[#デレミリ合同ライブ]]></description>
+            <link>https://idolmaster-official.jp/news/01_20640.html</link>
+            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20640.html</guid>
+            <pubDate>Sun, 20 Dec 2026 09:00:00 GMT</pubDate>
+            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/021/2026/12/NCZckkAfA0hh9opxzcyfPNKVvzPbCpsx.jpeg" length="0" type="image/jpeg"/>
+        </item>
         <item>
             <title><![CDATA[【デレミリ合同ライブ】「THE IDOLM@STER CINDERELLA GIRLS × MILLION LIVE! CLASH M@TCH!!」第3回は「れいともラジオ」♪アイドルへのおたよりを募集中！]]></title>
             <description><![CDATA[#デレミリ合同ライブ #フレあかラジオ #よしちづラジオ #れいともラジオ]]></description>
@@ -399,14 +407,6 @@
             <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20399.html</guid>
             <pubDate>Sun, 22 Nov 2026 10:00:00 GMT</pubDate>
             <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/021/2026/11/5Ztjq8ejM1COBp9AgnmizgzawS6wIX5h.jpeg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[【765】【シンデレラ】12月12・13日大阪・オリックス劇場にて開催される「xR LIVE REVIVAL」　現地チケット一般先着販売 & リセール受付が本日よりスタート！！]]></title>
-            <description><![CDATA[#アイマスxR_REVIVAL #はんげつ_REVIVAL #トイボ公演_もういっかい]]></description>
-            <link>https://idolmaster-official.jp/news/01_20420.html</link>
-            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20420.html</guid>
-            <pubDate>Sun, 22 Nov 2026 09:00:00 GMT</pubDate>
-            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/010/2026/11/CjNgwq0C3sVsPOFpIL6mbgWwmoVKwBI3.jpeg" length="0" type="image/jpeg"/>
         </item>
     </channel>
 </rss>
