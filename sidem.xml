@@ -4,10 +4,34 @@
         <description><![CDATA[アイマスポータルのニュースをRSSで提供している非公式サイトです。]]></description>
         <link>https://idolmaster-official.jp/news</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Tue, 22 Dec 2026 07:19:25 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 22 Dec 2026 17:50:53 GMT</lastBuildDate>
         <atom:link href="https://raw.githubusercontent.com/ogatomo21/idolmaster-unofficial-rss/refs/heads/rss/sidem.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Tue, 22 Dec 2026 07:19:25 GMT</pubDate>
+        <pubDate>Tue, 22 Dec 2026 17:50:53 GMT</pubDate>
         <language><![CDATA[ja]]></language>
+        <item>
+            <title><![CDATA[【生配信】「IM＠S RADIO」次回放送は1月5日(火)20時～ パーソナリティお二人によるお正月の映像付き生放送！]]></title>
+            <description><![CDATA[#アイマスch #ラジマス ]]></description>
+            <link>https://idolmaster-official.jp/news/01_20641.html</link>
+            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20641.html</guid>
+            <pubDate>Tue, 22 Dec 2026 12:00:00 GMT</pubDate>
+            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/002/2026/12/nCFvz8oy0V2ub1mhbGRu229ivZZifR1Y.jpeg" length="0" type="image/jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[【SideMF@NFES】～Wanna step in～ 長野公演 いよいよ今週末開催！展示・物販など現地施策情報を要チェック＆DAY1 昼公演の冒頭無料配信が決定！＆現地チケット・配信チケットも販売中！]]></title>
+            <description><![CDATA[#SideM #SideMFANFES_WSI]]></description>
+            <link>https://idolmaster-official.jp/news/01_20636.html</link>
+            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20636.html</guid>
+            <pubDate>Tue, 22 Dec 2026 09:00:00 GMT</pubDate>
+            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/009/2026/12/y5eUr6s5UwyTl7kyNVFkGoG3xUtqR6ID.jpeg" length="0" type="image/jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[【SideM】SideM×クッピーラムネコラボ催事の開催が決定！]]></title>
+            <description><![CDATA[【SideM】SideM×クッピーラムネコラボ催事の開催が決定！]]></description>
+            <link>https://idolmaster-official.jp/news/01_20653.html</link>
+            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20653.html</guid>
+            <pubDate>Tue, 22 Dec 2026 08:00:00 GMT</pubDate>
+            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/023/2026/12/QhOffBVPXVU40zQgnuL161mWk1DqWi19.jpeg" length="0" type="image/jpeg"/>
+        </item>
         <item>
             <title><![CDATA[【SideMF@NFES】 ～Wanna step in～  本日18:00より長野公演一般発売2次(先着)・12/24 12:00より幕張公演一般発売(先着)のお申し込み受付開始！]]></title>
             <description><![CDATA[#SideM #SideMFANFES_WSI]]></description>
@@ -383,30 +407,6 @@
             <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20251.html</guid>
             <pubDate>Wed, 18 Nov 2026 03:00:00 GMT</pubDate>
             <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/002/2026/11/z8GGrfIpl9hWbNRe7jYsPoFCM1vWLsPN.jpeg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[【SideMF@NFES】12月10日(木)「劇場版 アイドルマスター SideM × 劇場版 アイドリッシュセブン 一夜限りのコラボ上映会！」実施決定！！]]></title>
-            <description><![CDATA[#SideM #劇場版SideMFANFES_WGF #idolmaster #ムビナナ #アイナナ]]></description>
-            <link>https://idolmaster-official.jp/news/01_20385.html</link>
-            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20385.html</guid>
-            <pubDate>Tue, 17 Nov 2026 09:00:00 GMT</pubDate>
-            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/009/2026/11/p6eXeIPIYt6xaVKrHAHVq6VhhwHQQYB6.jpeg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[【明日まで！】【SideM】バースデー記念グッズ「THE IDOLM@STER SideM 315 Celebration Bouquet」2月にお誕生日を迎えるアイドルたちのバースデー記念グッズの受注は明日11月15日(日)まで！グッズのサンプルをご紹介♪]]></title>
-            <description><![CDATA[#SideM #アソビストア]]></description>
-            <link>https://idolmaster-official.jp/news/01_20339.html</link>
-            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20339.html</guid>
-            <pubDate>Sat, 14 Nov 2026 10:00:00 GMT</pubDate>
-            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/013/2026/11/KCV5vhwTbn0BASC0TS2WzG0fl4d1sMrL.jpeg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[【YouTube】「【ラジオ】冒頭15分は誰でも聞ける！2026年11月メンバー限定配信」配信ページ公開のお知らせ【アイドルマスターチャンネル】]]></title>
-            <description><![CDATA[#アイマスch]]></description>
-            <link>https://idolmaster-official.jp/news/01_20247.html</link>
-            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20247.html</guid>
-            <pubDate>Fri, 13 Nov 2026 09:10:00 GMT</pubDate>
-            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/002/2026/10/9C6rn0S8581uMAMNQ1BSwMWykTyQRN4j.jpeg" length="0" type="image/jpeg"/>
         </item>
     </channel>
 </rss>

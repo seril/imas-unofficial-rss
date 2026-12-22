@@ -4,10 +4,18 @@
         <description><![CDATA[アイマスポータルのニュースをRSSで提供している非公式サイトです。]]></description>
         <link>https://idolmaster-official.jp/news</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Tue, 22 Dec 2026 07:19:25 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 22 Dec 2026 17:50:53 GMT</lastBuildDate>
         <atom:link href="https://raw.githubusercontent.com/ogatomo21/idolmaster-unofficial-rss/refs/heads/rss/cinderellagirls.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Tue, 22 Dec 2026 07:19:25 GMT</pubDate>
+        <pubDate>Tue, 22 Dec 2026 17:50:53 GMT</pubDate>
         <language><![CDATA[ja]]></language>
+        <item>
+            <title><![CDATA[【生配信】「IM＠S RADIO」次回放送は1月5日(火)20時～ パーソナリティお二人によるお正月の映像付き生放送！]]></title>
+            <description><![CDATA[#アイマスch #ラジマス ]]></description>
+            <link>https://idolmaster-official.jp/news/01_20641.html</link>
+            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20641.html</guid>
+            <pubDate>Tue, 22 Dec 2026 12:00:00 GMT</pubDate>
+            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/002/2026/12/nCFvz8oy0V2ub1mhbGRu229ivZZifR1Y.jpeg" length="0" type="image/jpeg"/>
+        </item>
         <item>
             <title><![CDATA[【シンデレラ】1月16日(土)よりコトブキヤ秋葉原館にて「Phantom Rose Marche」開催決定！🌹]]></title>
             <description><![CDATA[#imas_cg #デレマス]]></description>
@@ -399,14 +407,6 @@
             <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20417.html</guid>
             <pubDate>Wed, 25 Nov 2026 09:00:00 GMT</pubDate>
             <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/019/2026/11/VBe3dtA0i5v1Bcj1iVLR39qKqIfABwBx.jpeg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[【シンデレラ】「15th ANNIVERSARY PARTY!!!! ~ for your ONE ~」「Cygamesフラワースタンド」ご観覧のお知らせ]]></title>
-            <description><![CDATA[#シンデレラ15thPARTY #デレマス ]]></description>
-            <link>https://idolmaster-official.jp/news/01_20390.html</link>
-            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20390.html</guid>
-            <pubDate>Wed, 25 Nov 2026 04:00:00 GMT</pubDate>
-            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/021/2026/11/Z33494d7kSyAv3a7TcBNV4JWP8zSiTvm.jpeg" length="0" type="image/jpeg"/>
         </item>
     </channel>
 </rss>

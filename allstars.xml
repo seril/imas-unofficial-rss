@@ -4,10 +4,18 @@
         <description><![CDATA[アイマスポータルのニュースをRSSで提供している非公式サイトです。]]></description>
         <link>https://idolmaster-official.jp/news</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Tue, 22 Dec 2026 07:19:25 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 22 Dec 2026 17:50:53 GMT</lastBuildDate>
         <atom:link href="https://raw.githubusercontent.com/ogatomo21/idolmaster-unofficial-rss/refs/heads/rss/allstars.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Tue, 22 Dec 2026 07:19:25 GMT</pubDate>
+        <pubDate>Tue, 22 Dec 2026 17:50:53 GMT</pubDate>
         <language><![CDATA[ja]]></language>
+        <item>
+            <title><![CDATA[【生配信】「IM＠S RADIO」次回放送は1月5日(火)20時～ パーソナリティお二人によるお正月の映像付き生放送！]]></title>
+            <description><![CDATA[#アイマスch #ラジマス ]]></description>
+            <link>https://idolmaster-official.jp/news/01_20641.html</link>
+            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20641.html</guid>
+            <pubDate>Tue, 22 Dec 2026 12:00:00 GMT</pubDate>
+            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/002/2026/12/nCFvz8oy0V2ub1mhbGRu229ivZZifR1Y.jpeg" length="0" type="image/jpeg"/>
+        </item>
         <item>
             <title><![CDATA[【765】「xR LIVE REVIVAL 菊地 真・萩原 雪歩 twin live “はんげつであえたら”」ご来場ありがとうございました！本日のセットリスト＆各種情報まとめはこちら！]]></title>
             <description><![CDATA[#アイマスxR_REVIVAL #はんげつ_REVIVAL #トイボ公演_もういっかい]]></description>
@@ -345,20 +353,20 @@
             <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/017/2026/09/z6vNEH8cIFVoAvBHN4IDorjAMvRxaXvz.jpeg" length="0" type="image/jpeg"/>
         </item>
         <item>
-            <title><![CDATA[【765】偶像大师 765PRO ALLSTARS bilibili官方收藏集正式推出！]]></title>
-            <description><![CDATA[#偶像大师 #アイマス #アイドルマスター]]></description>
-            <link>https://idolmaster-official.jp/news/01_19921.html</link>
-            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_19921.html</guid>
-            <pubDate>Sun, 20 Sep 2026 10:00:00 GMT</pubDate>
-            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/020/2026/09/bkji6wgfBNi14tE9SnZkMTMS7WtVPlF4.jpeg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
             <title><![CDATA[【765】アイドルマスター 765PRO ALLSTARS bilibili公式デジタルカードコレクション発売決定！]]></title>
             <description><![CDATA[#アイドルマスター#アイマス]]></description>
             <link>https://idolmaster-official.jp/news/01_19925.html</link>
             <guid isPermaLink="true">https://idolmaster-official.jp/news/01_19925.html</guid>
             <pubDate>Sun, 20 Sep 2026 10:00:00 GMT</pubDate>
             <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/020/2026/09/Et2F9K1YA3Pd09c8hlFVNSzKzcp8omBM.jpeg" length="0" type="image/jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[【765】偶像大师 765PRO ALLSTARS bilibili官方收藏集正式推出！]]></title>
+            <description><![CDATA[#偶像大师 #アイマス #アイドルマスター]]></description>
+            <link>https://idolmaster-official.jp/news/01_19921.html</link>
+            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_19921.html</guid>
+            <pubDate>Sun, 20 Sep 2026 10:00:00 GMT</pubDate>
+            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/020/2026/09/bkji6wgfBNi14tE9SnZkMTMS7WtVPlF4.jpeg" length="0" type="image/jpeg"/>
         </item>
         <item>
             <title><![CDATA[【765】菊地 真・萩原雪歩の「ちびぐるみ」がおなまえ入りポーチとセットでプレミアムバンダイに登場！]]></title>
@@ -398,14 +406,6 @@
             <link>https://idolmaster-official.jp/news/01_19895.html</link>
             <guid isPermaLink="true">https://idolmaster-official.jp/news/01_19895.html</guid>
             <pubDate>Thu, 17 Sep 2026 08:31:00 GMT</pubDate>
-            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/017/2026/09/rP0DQKk0BsdrAXGk0FLHiQrwGvJ4luXt.jpeg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[ 【偶像大师系列】「Anime Girls Project Store」将预计于9月22日在上海开业！「偶像大师」系列也将参加✨]]></title>
-            <description><![CDATA[#AnimeGirlsProjectStore #偶像大师]]></description>
-            <link>https://idolmaster-official.jp/news/01_19922.html</link>
-            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_19922.html</guid>
-            <pubDate>Thu, 17 Sep 2026 08:30:00 GMT</pubDate>
             <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/017/2026/09/rP0DQKk0BsdrAXGk0FLHiQrwGvJ4luXt.jpeg" length="0" type="image/jpeg"/>
         </item>
     </channel>
