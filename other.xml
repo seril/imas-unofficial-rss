@@ -4,10 +4,18 @@
         <description><![CDATA[アイマスポータルのニュースをRSSで提供している非公式サイトです。]]></description>
         <link>https://idolmaster-official.jp/news</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Tue, 22 Dec 2026 17:50:53 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 23 Dec 2026 06:53:51 GMT</lastBuildDate>
         <atom:link href="https://raw.githubusercontent.com/ogatomo21/idolmaster-unofficial-rss/refs/heads/rss/other.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Tue, 22 Dec 2026 17:50:53 GMT</pubDate>
+        <pubDate>Wed, 23 Dec 2026 06:53:51 GMT</pubDate>
         <language><![CDATA[ja]]></language>
+        <item>
+            <title><![CDATA[【MOIW2025】「THE IDOLM@STER M＠STERS OF IDOL WORLD 2025」Blu-ray PERFECT BOXが本日発売！！カードフォリオ MOIW2025 プレミアムパックも数量限定で再販売！]]></title>
+            <description><![CDATA[#アイマスMOIW2025 #描きマスMOIW2025]]></description>
+            <link>https://idolmaster-official.jp/news/01_20668.html</link>
+            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20668.html</guid>
+            <pubDate>Wed, 23 Dec 2026 03:00:00 GMT</pubDate>
+            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/009/2026/12/DsrOeizRy7UCWxgyMoamhI5ABx0mXhnb.jpeg" length="0" type="image/jpeg"/>
+        </item>
         <item>
             <title><![CDATA[【生配信】「IM＠S RADIO」次回放送は1月5日(火)20時～ パーソナリティお二人によるお正月の映像付き生放送！]]></title>
             <description><![CDATA[#アイマスch #ラジマス ]]></description>
@@ -145,20 +153,20 @@
             <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/009/2026/11/tHAovXyyTdRksH9Xx7JwIriNcbeeMrlD.jpeg" length="0" type="image/jpeg"/>
         </item>
         <item>
-            <title><![CDATA[ 【 #ヴイアラ 】<3rdLIVE&MEETING> コンサートライトのレギュレーション一部変更のお知らせ]]></title>
-            <description><![CDATA[ 【 #ヴイアラ 】<3rdLIVE&MEETING> コンサートライトのレギュレーション一部変更のお知らせ]]></description>
-            <link>https://idolmaster-official.jp/news/01_20400.html</link>
-            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20400.html</guid>
-            <pubDate>Thu, 19 Nov 2026 06:15:00 GMT</pubDate>
-            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/010/2026/11/3XUJMHrc7HACUJQ6wCX8UmWErpx5E5Qt.jpeg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
             <title><![CDATA[【 #ヴイアラ 】3rdLIVE&MEETINGの公式グッズ事前販売が開始！受注は11/29(日)まで！]]></title>
             <description><![CDATA[【 #ヴイアラ 】3rdLIVE&MEETINGの公式グッズ事前販売が開始！受注は11/29(日)まで！]]></description>
             <link>https://idolmaster-official.jp/news/01_20395.html</link>
             <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20395.html</guid>
             <pubDate>Thu, 19 Nov 2026 06:15:00 GMT</pubDate>
             <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/009/2026/11/jrPa9R3gGHBCQTEdc4hDEKhFfAVVMcfM.jpeg" length="0" type="image/jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[ 【 #ヴイアラ 】<3rdLIVE&MEETING> コンサートライトのレギュレーション一部変更のお知らせ]]></title>
+            <description><![CDATA[ 【 #ヴイアラ 】<3rdLIVE&MEETING> コンサートライトのレギュレーション一部変更のお知らせ]]></description>
+            <link>https://idolmaster-official.jp/news/01_20400.html</link>
+            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20400.html</guid>
+            <pubDate>Thu, 19 Nov 2026 06:15:00 GMT</pubDate>
+            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/010/2026/11/3XUJMHrc7HACUJQ6wCX8UmWErpx5E5Qt.jpeg" length="0" type="image/jpeg"/>
         </item>
         <item>
             <title><![CDATA[【 #ヴイアラ 】11月23日(月・祝)13時より「灯里愛夏 BIRTHDAY ONLINE LIVE 2026 延期公演」の同時視聴上映会がZ-aNにて実施決定！]]></title>
@@ -399,14 +407,6 @@
             <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20134.html</guid>
             <pubDate>Sat, 10 Oct 2026 05:00:00 GMT</pubDate>
             <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/1004/2026/10/kd5CdYPJCoo4mK57CYxXJNHfGTLVemwt.jpeg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[【 #ヴイアラ】「レトラ BIRTHDAY ONLINE LIVE 2026」現地ライブビューイングチケット特典グッズデザイン公開！チケットの先行抽選申込は10月11日(日)まで！]]></title>
-            <description><![CDATA[#レトラ誕生祭2026]]></description>
-            <link>https://idolmaster-official.jp/news/01_20132.html</link>
-            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20132.html</guid>
-            <pubDate>Fri, 09 Oct 2026 10:00:00 GMT</pubDate>
-            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/010/2026/10/G0J0Zbe7ZeU8vw60ArQ71SuTa16p6RZU.jpeg" length="0" type="image/jpeg"/>
         </item>
     </channel>
 </rss>
