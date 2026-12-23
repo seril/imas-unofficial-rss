@@ -4,10 +4,18 @@
         <description><![CDATA[アイマスポータルのニュースをRSSで提供している非公式サイトです。]]></description>
         <link>https://idolmaster-official.jp/news</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Wed, 23 Dec 2026 06:53:51 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 23 Dec 2026 17:44:31 GMT</lastBuildDate>
         <atom:link href="https://raw.githubusercontent.com/ogatomo21/idolmaster-unofficial-rss/refs/heads/rss/gakuen.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Wed, 23 Dec 2026 06:53:51 GMT</pubDate>
+        <pubDate>Wed, 23 Dec 2026 17:44:31 GMT</pubDate>
         <language><![CDATA[ja]]></language>
+        <item>
+            <title><![CDATA[「学園アイドルマスター ポップアップストア 2026 ギアビート・コンチェルト」商品取扱説明書の誤表記について]]></title>
+            <description><![CDATA[「学園アイドルマスター ポップアップストア 2026 ギアビート・コンチェルト」商品取扱説明書の誤表記について]]></description>
+            <link>https://idolmaster-official.jp/news/01_20692.html</link>
+            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20692.html</guid>
+            <pubDate>Wed, 23 Dec 2026 09:45:00 GMT</pubDate>
+            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/system/news_img.jpeg" length="0" type="image/jpeg"/>
+        </item>
         <item>
             <title><![CDATA[【偶像大師系列】『THE IDOLM@STER Series POP-UP STORE in TAIPEI 2027 寶島紀行』商品及購物特典情報公開!]]></title>
             <description><![CDATA[【偶像大師系列】『THE IDOLM@STER Series POP-UP STORE in TAIPEI 2027 寶島紀行』商品及購物特典情報公開!]]></description>
@@ -329,20 +337,20 @@
             <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/002/2026/11/lnvvfOxsB7J2vvY7exOHaVXRPSt7QD45.jpeg" length="0" type="image/jpeg"/>
         </item>
         <item>
-            <title><![CDATA[【学マス】学園アイドルマスター LIVE TOUR -標- ファイナル公演はいよいよ明日から！ Kアリーナ横浜にて開催！]]></title>
-            <description><![CDATA[#学マス　#学マス標ツアー　#学マス標ツアー_ファイナル公演]]></description>
-            <link>https://idolmaster-official.jp/news/01_20274.html</link>
-            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20274.html</guid>
-            <pubDate>Fri, 06 Nov 2026 10:00:00 GMT</pubDate>
-            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/021/2026/11/anCBiVTjg9MmmN8i3eTainxayaxOxlKt.jpeg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
             <title><![CDATA[【12/10追記】12月24日(木) 19:00～(JST) アイマス年末感謝祭🌎みんなで振り返りM@S 配信決定！WW特別アンケート企画も開始！]]></title>
             <description><![CDATA[#アイマス年末感謝祭2026]]></description>
             <link>https://idolmaster-official.jp/news/01_20112.html</link>
             <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20112.html</guid>
             <pubDate>Fri, 06 Nov 2026 10:00:00 GMT</pubDate>
             <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/002/2026/11/iPd73aNVwm35k9x3YEqbBOzWMAfsKav7.jpeg" length="0" type="image/jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[【学マス】学園アイドルマスター LIVE TOUR -標- ファイナル公演はいよいよ明日から！ Kアリーナ横浜にて開催！]]></title>
+            <description><![CDATA[#学マス　#学マス標ツアー　#学マス標ツアー_ファイナル公演]]></description>
+            <link>https://idolmaster-official.jp/news/01_20274.html</link>
+            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20274.html</guid>
+            <pubDate>Fri, 06 Nov 2026 10:00:00 GMT</pubDate>
+            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/021/2026/11/anCBiVTjg9MmmN8i3eTainxayaxOxlKt.jpeg" length="0" type="image/jpeg"/>
         </item>
         <item>
             <title><![CDATA[ 【学マス】#初星えらべるログボ比率予想 キャンペーン開催中！]]></title>
@@ -399,14 +407,6 @@
             <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20228.html</guid>
             <pubDate>Mon, 02 Nov 2026 03:00:00 GMT</pubDate>
             <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/017/2026/10/b2aZdzwQFkBo6L2Y3rzr0Dgot7cPEoTf.jpeg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[【学マス】「学園アイドルマスター LIVE TOUR -標-  ファイナル公演」の開催を記念して、Ｋアリーナ横浜でコラボドリンクの発売が決定！]]></title>
-            <description><![CDATA[#学マス #学園アイドルマスター #標ツアー_ファイナル公演]]></description>
-            <link>https://idolmaster-official.jp/news/01_20231.html</link>
-            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20231.html</guid>
-            <pubDate>Fri, 30 Oct 2026 09:10:00 GMT</pubDate>
-            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/017/2026/10/zFteHXWeMnMowHnXYTUrgCvjnChPxq5V.jpeg" length="0" type="image/jpeg"/>
         </item>
     </channel>
 </rss>
