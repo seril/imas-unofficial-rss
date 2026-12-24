@@ -4,10 +4,18 @@
         <description><![CDATA[アイマスポータルのニュースをRSSで提供している非公式サイトです。]]></description>
         <link>https://idolmaster-official.jp/news</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Wed, 23 Dec 2026 17:44:28 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 24 Dec 2026 07:03:44 GMT</lastBuildDate>
         <atom:link href="https://raw.githubusercontent.com/ogatomo21/idolmaster-unofficial-rss/refs/heads/rss/sidem.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Wed, 23 Dec 2026 17:44:28 GMT</pubDate>
+        <pubDate>Thu, 24 Dec 2026 07:03:44 GMT</pubDate>
         <language><![CDATA[ja]]></language>
+        <item>
+            <title><![CDATA[【アイドルマスターシリーズ】「アイドルマスター オフィシャルショップ アトレ秋葉原店」施設改装に伴う一時休業・仮営業・リニューアルのお知らせ]]></title>
+            <description><![CDATA[【アイドルマスターシリーズ】「アイドルマスター オフィシャルショップ アトレ秋葉原店」施設改装に伴う一時休業・仮営業・リニューアルのお知らせ]]></description>
+            <link>https://idolmaster-official.jp/news/01_20690.html</link>
+            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20690.html</guid>
+            <pubDate>Thu, 24 Dec 2026 02:00:00 GMT</pubDate>
+            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/017/2026/12/9YKA7bFttZeZTJ1Ge29DlATDb6LRWnYJ.jpeg" length="0" type="image/jpeg"/>
+        </item>
         <item>
             <title><![CDATA[【偶像大師系列】『THE IDOLM@STER Series POP-UP STORE in TAIPEI 2027 寶島紀行』商品及購物特典情報公開!]]></title>
             <description><![CDATA[【偶像大師系列】『THE IDOLM@STER Series POP-UP STORE in TAIPEI 2027 寶島紀行』商品及購物特典情報公開!]]></description>
@@ -85,7 +93,7 @@
             <description><![CDATA[#SideM　#歌舞伎三一五]]></description>
             <link>https://idolmaster-official.jp/news/01_20625.html</link>
             <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20625.html</guid>
-            <pubDate>Fri, 18 Dec 2026 09:05:00 GMT</pubDate>
+            <pubDate>Thu, 24 Dec 2026 03:00:00 GMT</pubDate>
             <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/1002/2026/12/dE6okl2yfR0hoyhvA5KbxGe8IyZf6He6.jpeg" length="0" type="image/jpeg"/>
         </item>
         <item>
@@ -399,14 +407,6 @@
             <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20406.html</guid>
             <pubDate>Fri, 20 Nov 2026 09:00:00 GMT</pubDate>
             <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/009/2026/11/fwKsgf0HQpNOLBHvhO1O1K87QMOefWB1.jpeg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[【SideM】本日11月20日(金)よりアイドルマスター SideM POP UP SHOP『～Who howls at night?～ marche』事後通販開始！🐺🌙]]></title>
-            <description><![CDATA[#SideM]]></description>
-            <link>https://idolmaster-official.jp/news/01_20402.html</link>
-            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20402.html</guid>
-            <pubDate>Fri, 20 Nov 2026 08:05:00 GMT</pubDate>
-            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/017/2026/11/xKOxMqnhm1C305mKDt6SYGmghUNsHzYo.jpeg" length="0" type="image/jpeg"/>
         </item>
     </channel>
 </rss>
