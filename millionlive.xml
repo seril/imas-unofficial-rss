@@ -4,10 +4,50 @@
         <description><![CDATA[アイマスポータルのニュースをRSSで提供している非公式サイトです。]]></description>
         <link>https://idolmaster-official.jp/news</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Thu, 24 Dec 2026 07:03:44 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 24 Dec 2026 17:33:00 GMT</lastBuildDate>
         <atom:link href="https://raw.githubusercontent.com/ogatomo21/idolmaster-unofficial-rss/refs/heads/rss/millionlive.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Thu, 24 Dec 2026 07:03:44 GMT</pubDate>
+        <pubDate>Thu, 24 Dec 2026 17:33:00 GMT</pubDate>
         <language><![CDATA[ja]]></language>
+        <item>
+            <title><![CDATA[『アイマス年末感謝祭🌎みんなで振り返りM@S』各ブランドお知らせまとめ]]></title>
+            <description><![CDATA[#アイマス年末感謝祭2026 #IMASYearEndStream2026]]></description>
+            <link>https://idolmaster-official.jp/news/01_20511.html</link>
+            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20511.html</guid>
+            <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/008/2026/12/Txruf89kSUiALei5Au9GmoO85QjoPCL3.jpeg" length="0" type="image/jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[『アイマス年末感謝祭🌎みんなで振り返りM@S』お知らせまとめ]]></title>
+            <description><![CDATA[#アイマス年末感謝祭2026 #IMASYearEndStream2026]]></description>
+            <link>https://idolmaster-official.jp/news/01_20512.html</link>
+            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20512.html</guid>
+            <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/002/2026/12/i0UQpwxhCiqc9uVs2LaFy0gGru7tGxuh.jpeg" length="0" type="image/jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[【YouTube】【24/7Stream】『グルメ編「アイドルマスター」シリーズ楽曲プレイリスト』配信のお知らせ【アイドルマスターチャンネル】]]></title>
+            <description><![CDATA[#アイマスch]]></description>
+            <link>https://idolmaster-official.jp/news/01_20674.html</link>
+            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20674.html</guid>
+            <pubDate>Thu, 24 Dec 2026 11:55:00 GMT</pubDate>
+            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/002/2026/12/wGOiyF8Ro2ZVAXiaOorHvhKwf2VcQl3e.jpeg" length="0" type="image/jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[『アイマス年末感謝祭🌎みんなで振り返りM@S』抽選で計8名様にキャストのサイン色紙をプレゼント！]]></title>
+            <description><![CDATA[#アイマス年末感謝祭2026]]></description>
+            <link>https://idolmaster-official.jp/news/01_20509.html</link>
+            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20509.html</guid>
+            <pubDate>Thu, 24 Dec 2026 10:00:00 GMT</pubDate>
+            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/002/2026/12/WMPUIPnHTWsH1NwsB0he6KNkJbkcENmL.jpeg" length="0" type="image/jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[【ミリシタ】2026年12月31日(木)23:40頃～ 「ミリシタカウントダウン！2026-2027」配信予定！]]></title>
+            <description><![CDATA[#ミリシタカウントダウン]]></description>
+            <link>https://idolmaster-official.jp/news/01_20697.html</link>
+            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20697.html</guid>
+            <pubDate>Thu, 24 Dec 2026 10:00:00 GMT</pubDate>
+            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/1008/2026/12/aGTD5fcVjM3kcQ1SZUoVqdOrJk6RrNut.jpeg" length="0" type="image/jpeg"/>
+        </item>
         <item>
             <title><![CDATA[【アイドルマスターシリーズ】「アイドルマスター オフィシャルショップ アトレ秋葉原店」施設改装に伴う一時休業・仮営業・リニューアルのお知らせ]]></title>
             <description><![CDATA[【アイドルマスターシリーズ】「アイドルマスター オフィシャルショップ アトレ秋葉原店」施設改装に伴う一時休業・仮営業・リニューアルのお知らせ]]></description>
@@ -366,46 +406,6 @@
             <link>https://idolmaster-official.jp/news/01_20362.html</link>
             <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20362.html</guid>
             <pubDate>Thu, 12 Nov 2026 08:30:00 GMT</pubDate>
-            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/009/2026/10/s4aNNv0ZpXPwz4kc5YIEBW4uDguYvvJE.jpeg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[【受注は明日まで！】 ミリオン12thのBlu-rayの受注は11/12(木)まで！ダイジェスト映像も公開中！]]></title>
-            <description><![CDATA[#ミリオン12th ]]></description>
-            <link>https://idolmaster-official.jp/news/01_20356.html</link>
-            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20356.html</guid>
-            <pubDate>Wed, 11 Nov 2026 08:00:00 GMT</pubDate>
-            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/009/2026/10/s4aNNv0ZpXPwz4kc5YIEBW4uDguYvvJE.jpeg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[【ラジオ】「IM＠S RADIO」次回放送は11月24日(火)20時～ ゲスト三瓶 由布子さん！]]></title>
-            <description><![CDATA[#アイマスch #ラジマス ]]></description>
-            <link>https://idolmaster-official.jp/news/01_20291.html</link>
-            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20291.html</guid>
-            <pubDate>Tue, 10 Nov 2026 11:50:00 GMT</pubDate>
-            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/002/2026/11/xWzXzMOjVToOY0w2ySVWbRYuLQUPMFT8.jpeg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[＜受注締切まであと3日！＞【ミリアニ】🦋OVA「アイドルマスター ミリオンライブ！～いつか、真ん中で～」🦋 新規録り下ろしボイス搭載ワイヤレスイヤホン＆ワイヤレス充電器 受注受付中！]]></title>
-            <description><![CDATA[#ミリオンライブ #ミリアニ]]></description>
-            <link>https://idolmaster-official.jp/news/01_20257.html</link>
-            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20257.html</guid>
-            <pubDate>Tue, 10 Nov 2026 03:00:00 GMT</pubDate>
-            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/023/2026/10/e8Alt31Bkufl49FQ5iVdjLA6VCOIT44M.jpeg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[【デレミリ合同】CINDERELLA GIRLS × MILLION LIVE! CLASH M@TCH!!公式グッズ事前販売中！2ブランドのアイドル応援必須アイテム♪]]></title>
-            <description><![CDATA[#デレミリ合同ライブ]]></description>
-            <link>https://idolmaster-official.jp/news/01_20307.html</link>
-            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20307.html</guid>
-            <pubDate>Sun, 08 Nov 2026 09:30:00 GMT</pubDate>
-            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/007/2026/10/AmkcEHB1BBhusARmTG3p5Md8BTUSvAcv.jpeg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[【ダイジェスト公開中！】 ミリオン12thのBlu-rayの受注は11/12(木)まで！]]></title>
-            <description><![CDATA[#ミリオン12th ]]></description>
-            <link>https://idolmaster-official.jp/news/01_20305.html</link>
-            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20305.html</guid>
-            <pubDate>Sun, 08 Nov 2026 03:10:00 GMT</pubDate>
             <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/009/2026/10/s4aNNv0ZpXPwz4kc5YIEBW4uDguYvvJE.jpeg" length="0" type="image/jpeg"/>
         </item>
     </channel>

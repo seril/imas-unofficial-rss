@@ -4,10 +4,58 @@
         <description><![CDATA[アイマスポータルのニュースをRSSで提供している非公式サイトです。]]></description>
         <link>https://idolmaster-official.jp/news</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Thu, 24 Dec 2026 07:03:44 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 24 Dec 2026 17:33:00 GMT</lastBuildDate>
         <atom:link href="https://raw.githubusercontent.com/ogatomo21/idolmaster-unofficial-rss/refs/heads/rss/sidem.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Thu, 24 Dec 2026 07:03:44 GMT</pubDate>
+        <pubDate>Thu, 24 Dec 2026 17:33:00 GMT</pubDate>
         <language><![CDATA[ja]]></language>
+        <item>
+            <title><![CDATA[『アイマス年末感謝祭🌎みんなで振り返りM@S』お知らせまとめ]]></title>
+            <description><![CDATA[#アイマス年末感謝祭2026 #IMASYearEndStream2026]]></description>
+            <link>https://idolmaster-official.jp/news/01_20512.html</link>
+            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20512.html</guid>
+            <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/002/2026/12/i0UQpwxhCiqc9uVs2LaFy0gGru7tGxuh.jpeg" length="0" type="image/jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[『アイマス年末感謝祭🌎みんなで振り返りM@S』各ブランドお知らせまとめ]]></title>
+            <description><![CDATA[#アイマス年末感謝祭2026 #IMASYearEndStream2026]]></description>
+            <link>https://idolmaster-official.jp/news/01_20511.html</link>
+            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20511.html</guid>
+            <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/008/2026/12/Txruf89kSUiALei5Au9GmoO85QjoPCL3.jpeg" length="0" type="image/jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[【YouTube】【24/7Stream】『グルメ編「アイドルマスター」シリーズ楽曲プレイリスト』配信のお知らせ【アイドルマスターチャンネル】]]></title>
+            <description><![CDATA[#アイマスch]]></description>
+            <link>https://idolmaster-official.jp/news/01_20674.html</link>
+            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20674.html</guid>
+            <pubDate>Thu, 24 Dec 2026 11:55:00 GMT</pubDate>
+            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/002/2026/12/wGOiyF8Ro2ZVAXiaOorHvhKwf2VcQl3e.jpeg" length="0" type="image/jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[『アイマス年末感謝祭🌎みんなで振り返りM@S』抽選で計8名様にキャストのサイン色紙をプレゼント！]]></title>
+            <description><![CDATA[#アイマス年末感謝祭2026]]></description>
+            <link>https://idolmaster-official.jp/news/01_20509.html</link>
+            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20509.html</guid>
+            <pubDate>Thu, 24 Dec 2026 10:00:00 GMT</pubDate>
+            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/002/2026/12/WMPUIPnHTWsH1NwsB0he6KNkJbkcENmL.jpeg" length="0" type="image/jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[【SideM】天道輝＆秋月涼、ピエール＆秋山隼人、黒野玄武＆眉見鋭心、伊瀬谷四季＆古論クリスがプロデュースした食器の受注販売が本日よりスタート！描きおろしイラストを使用した記念グッズも♪]]></title>
+            <description><![CDATA[#SideM ]]></description>
+            <link>https://idolmaster-official.jp/news/01_20595.html</link>
+            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20595.html</guid>
+            <pubDate>Thu, 24 Dec 2026 09:00:00 GMT</pubDate>
+            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/013/2026/12/hBGCkqyqVuqRkU20cvegjG6VqwbLPF6X.jpeg" length="0" type="image/jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[【SideM】「- THE LOYAL FELLOWS- DRAMATIC STARS × HUB」が1月21日（木）より開催！ 1月5日（火）12時より予約開始🍺]]></title>
+            <description><![CDATA[#SideM]]></description>
+            <link>https://idolmaster-official.jp/news/01_20679.html</link>
+            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20679.html</guid>
+            <pubDate>Thu, 24 Dec 2026 08:00:00 GMT</pubDate>
+            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/023/2026/12/kOeadsgCzjdgLyHUULrYjREMla1Z58qQ.jpeg" length="0" type="image/jpeg"/>
+        </item>
         <item>
             <title><![CDATA[【アイドルマスターシリーズ】「アイドルマスター オフィシャルショップ アトレ秋葉原店」施設改装に伴う一時休業・仮営業・リニューアルのお知らせ]]></title>
             <description><![CDATA[【アイドルマスターシリーズ】「アイドルマスター オフィシャルショップ アトレ秋葉原店」施設改装に伴う一時休業・仮営業・リニューアルのお知らせ]]></description>
@@ -359,54 +407,6 @@
             <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20434.html</guid>
             <pubDate>Wed, 25 Nov 2026 03:00:00 GMT</pubDate>
             <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/009/2026/11/x0BFK7OO1WFqehKQjyMz0aHLopNxivfZ.jpeg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[【ラジオ】「IM＠S RADIO」次回放送は12月8日(火)20時～ ゲスト牧野 由依さん！]]></title>
-            <description><![CDATA[#アイマスch #ラジマス ]]></description>
-            <link>https://idolmaster-official.jp/news/01_20386.html</link>
-            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20386.html</guid>
-            <pubDate>Tue, 24 Nov 2026 11:55:00 GMT</pubDate>
-            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/002/2026/12/gsNP5C6sqbr0DBKHX7PsBMaiaSJLnKVj.jpeg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[【偶像大師系列】『THE IDOLM@STER Series POP-UP STORE in TAIPEI 2027 寶島紀行』確定舉辦！]]></title>
-            <description><![CDATA[【偶像大師系列】『THE IDOLM@STER Series POP-UP STORE in TAIPEI 2027 寶島紀行』確定舉辦！]]></description>
-            <link>https://idolmaster-official.jp/news/01_20411.html</link>
-            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20411.html</guid>
-            <pubDate>Tue, 24 Nov 2026 08:02:00 GMT</pubDate>
-            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/017/2026/11/At5qZfkUtu6lFgAmAQ5PszsotVCuSPjI.jpeg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[【アイドルマスターシリーズ】『THE IDOLM@STER Series POP-UP STORE in TAIPEI 2027 寶島紀行』開催決定！]]></title>
-            <description><![CDATA[【アイドルマスターシリーズ】『THE IDOLM@STER Series POP-UP STORE in TAIPEI 2027 寶島紀行』開催決定！]]></description>
-            <link>https://idolmaster-official.jp/news/01_20408.html</link>
-            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20408.html</guid>
-            <pubDate>Tue, 24 Nov 2026 08:01:00 GMT</pubDate>
-            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/017/2026/11/At5qZfkUtu6lFgAmAQ5PszsotVCuSPjI.jpeg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[【SideM】「315 MODE」vol.2 SPRINGのグッズが登場！11/24(火)より受注受付スタート！]]></title>
-            <description><![CDATA[#SideM #アソビストア]]></description>
-            <link>https://idolmaster-official.jp/news/01_20302.html</link>
-            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20302.html</guid>
-            <pubDate>Sat, 21 Nov 2026 11:00:00 GMT</pubDate>
-            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/009/2026/11/uuyA4fnFyvhp7o1aBAaFvAeqz5GygPAf.jpeg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[【SideM】『Mフェス 2026 in Winter Wonderland』全企業・サービス展開内容を公開🎄🌟]]></title>
-            <description><![CDATA[#SideM #Mフェス2026]]></description>
-            <link>https://idolmaster-official.jp/news/01_20398.html</link>
-            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20398.html</guid>
-            <pubDate>Fri, 20 Nov 2026 09:30:00 GMT</pubDate>
-            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/1002/2026/09/aiCYqTYTBkxutg8WI2U36vFt6lCKot9W.jpeg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[【SideMF@NFES】 ～Wanna step in～  明日13:00より長野公演一般発売(先着)・12:00より幕張公演アソビストア一般会員先行のお申し込み受付開始！]]></title>
-            <description><![CDATA[#SideM #SideMFANFES_WSI]]></description>
-            <link>https://idolmaster-official.jp/news/01_20406.html</link>
-            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20406.html</guid>
-            <pubDate>Fri, 20 Nov 2026 09:00:00 GMT</pubDate>
-            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/009/2026/11/fwKsgf0HQpNOLBHvhO1O1K87QMOefWB1.jpeg" length="0" type="image/jpeg"/>
         </item>
     </channel>
 </rss>
