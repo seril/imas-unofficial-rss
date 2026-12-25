@@ -4,18 +4,10 @@
         <description><![CDATA[アイマスポータルのニュースをRSSで提供している非公式サイトです。]]></description>
         <link>https://idolmaster-official.jp/news</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Thu, 24 Dec 2026 17:33:00 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 25 Dec 2026 07:25:38 GMT</lastBuildDate>
         <atom:link href="https://raw.githubusercontent.com/ogatomo21/idolmaster-unofficial-rss/refs/heads/rss/other.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Thu, 24 Dec 2026 17:33:00 GMT</pubDate>
+        <pubDate>Fri, 25 Dec 2026 07:25:38 GMT</pubDate>
         <language><![CDATA[ja]]></language>
-        <item>
-            <title><![CDATA[『アイマス年末感謝祭🌎みんなで振り返りM@S』お知らせまとめ]]></title>
-            <description><![CDATA[#アイマス年末感謝祭2026 #IMASYearEndStream2026]]></description>
-            <link>https://idolmaster-official.jp/news/01_20512.html</link>
-            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20512.html</guid>
-            <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
-            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/002/2026/12/i0UQpwxhCiqc9uVs2LaFy0gGru7tGxuh.jpeg" length="0" type="image/jpeg"/>
-        </item>
         <item>
             <title><![CDATA[『アイマス年末感謝祭🌎みんなで振り返りM@S』各ブランドお知らせまとめ]]></title>
             <description><![CDATA[#アイマス年末感謝祭2026 #IMASYearEndStream2026]]></description>
@@ -23,6 +15,14 @@
             <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20511.html</guid>
             <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
             <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/008/2026/12/Txruf89kSUiALei5Au9GmoO85QjoPCL3.jpeg" length="0" type="image/jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[『アイマス年末感謝祭🌎みんなで振り返りM@S』お知らせまとめ]]></title>
+            <description><![CDATA[#アイマス年末感謝祭2026 #IMASYearEndStream2026]]></description>
+            <link>https://idolmaster-official.jp/news/01_20512.html</link>
+            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20512.html</guid>
+            <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/002/2026/12/i0UQpwxhCiqc9uVs2LaFy0gGru7tGxuh.jpeg" length="0" type="image/jpeg"/>
         </item>
         <item>
             <title><![CDATA[【YouTube】【24/7Stream】『グルメ編「アイドルマスター」シリーズ楽曲プレイリスト』配信のお知らせ【アイドルマスターチャンネル】]]></title>
@@ -177,20 +177,20 @@
             <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/009/2026/11/tHAovXyyTdRksH9Xx7JwIriNcbeeMrlD.jpeg" length="0" type="image/jpeg"/>
         </item>
         <item>
-            <title><![CDATA[ 【 #ヴイアラ 】<3rdLIVE&MEETING> コンサートライトのレギュレーション一部変更のお知らせ]]></title>
-            <description><![CDATA[ 【 #ヴイアラ 】<3rdLIVE&MEETING> コンサートライトのレギュレーション一部変更のお知らせ]]></description>
-            <link>https://idolmaster-official.jp/news/01_20400.html</link>
-            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20400.html</guid>
-            <pubDate>Thu, 19 Nov 2026 06:15:00 GMT</pubDate>
-            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/010/2026/11/3XUJMHrc7HACUJQ6wCX8UmWErpx5E5Qt.jpeg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
             <title><![CDATA[【 #ヴイアラ 】3rdLIVE&MEETINGの公式グッズ事前販売が開始！受注は11/29(日)まで！]]></title>
             <description><![CDATA[【 #ヴイアラ 】3rdLIVE&MEETINGの公式グッズ事前販売が開始！受注は11/29(日)まで！]]></description>
             <link>https://idolmaster-official.jp/news/01_20395.html</link>
             <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20395.html</guid>
             <pubDate>Thu, 19 Nov 2026 06:15:00 GMT</pubDate>
             <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/009/2026/11/jrPa9R3gGHBCQTEdc4hDEKhFfAVVMcfM.jpeg" length="0" type="image/jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[ 【 #ヴイアラ 】<3rdLIVE&MEETING> コンサートライトのレギュレーション一部変更のお知らせ]]></title>
+            <description><![CDATA[ 【 #ヴイアラ 】<3rdLIVE&MEETING> コンサートライトのレギュレーション一部変更のお知らせ]]></description>
+            <link>https://idolmaster-official.jp/news/01_20400.html</link>
+            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20400.html</guid>
+            <pubDate>Thu, 19 Nov 2026 06:15:00 GMT</pubDate>
+            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/010/2026/11/3XUJMHrc7HACUJQ6wCX8UmWErpx5E5Qt.jpeg" length="0" type="image/jpeg"/>
         </item>
         <item>
             <title><![CDATA[【 #ヴイアラ 】11月23日(月・祝)13時より「灯里愛夏 BIRTHDAY ONLINE LIVE 2026 延期公演」の同時視聴上映会がZ-aNにて実施決定！]]></title>
