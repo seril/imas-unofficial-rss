@@ -4,10 +4,18 @@
         <description><![CDATA[アイマスポータルのニュースをRSSで提供している非公式サイトです。]]></description>
         <link>https://idolmaster-official.jp/news</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Fri, 25 Dec 2026 17:29:28 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 26 Dec 2026 06:59:25 GMT</lastBuildDate>
         <atom:link href="https://raw.githubusercontent.com/ogatomo21/idolmaster-unofficial-rss/refs/heads/rss/other.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Fri, 25 Dec 2026 17:29:28 GMT</pubDate>
+        <pubDate>Sat, 26 Dec 2026 06:59:25 GMT</pubDate>
         <language><![CDATA[ja]]></language>
+        <item>
+            <title><![CDATA[【 #ヴイアラ 】3rdLIVE&MEETINGの＜名古屋公演＞現地チケット一般発売（先着）・＜東京公演＞現地チケット アソビストア一般会員3次先行が受付中！お申込みの受付は1/24(日)23:59まで！]]></title>
+            <description><![CDATA[【 #ヴイアラ 】3rdLIVE&MEETINGの＜名古屋公演＞現地チケット一般発売（先着）・＜東京公演＞現地チケット アソビストア一般会員3次先行が受付中！お申込みの受付は1/24(日)23:59まで！]]></description>
+            <link>https://idolmaster-official.jp/news/01_20716.html</link>
+            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20716.html</guid>
+            <pubDate>Sat, 26 Dec 2026 06:05:00 GMT</pubDate>
+            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/011/2026/12/vVlklTX0UAettvlMd00nPBjNhyXYtTSI.jpeg" length="0" type="image/jpeg"/>
+        </item>
         <item>
             <title><![CDATA[『アイマス年末感謝祭🌎みんなで振り返りM@S』各ブランドお知らせまとめ]]></title>
             <description><![CDATA[#アイマス年末感謝祭2026 #IMASYearEndStream2026]]></description>
@@ -399,14 +407,6 @@
             <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20100.html</guid>
             <pubDate>Mon, 12 Oct 2026 09:00:00 GMT</pubDate>
             <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/011/2026/10/O7VSRoPYNRBNtVlYsFgvyX2AWhrl9wiN.jpeg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[<本日まで!!>【 #ヴイアラ】「上水流宇宙 BIRTHDAY ONLINE LIVE 2026」のアーカイブ配信チケット販売は本日18時まで！同時視聴上映会も本日13時より実施！]]></title>
-            <description><![CDATA[#宇宙誕生祭2026]]></description>
-            <link>https://idolmaster-official.jp/news/01_20125.html</link>
-            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20125.html</guid>
-            <pubDate>Mon, 12 Oct 2026 03:00:00 GMT</pubDate>
-            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/011/2026/10/Q8ym0SzcYR6fl1YSAfEQkwjXwCN4yIgq.jpeg" length="0" type="image/jpeg"/>
         </item>
     </channel>
 </rss>
