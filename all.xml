@@ -4,10 +4,26 @@
         <description><![CDATA[アイマスポータルのニュースをRSSで提供している非公式サイトです。]]></description>
         <link>https://idolmaster-official.jp/news</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Mon, 28 Dec 2026 07:45:26 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 28 Dec 2026 21:21:57 GMT</lastBuildDate>
         <atom:link href="https://raw.githubusercontent.com/ogatomo21/idolmaster-unofficial-rss/refs/heads/rss/all.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Mon, 28 Dec 2026 07:45:26 GMT</pubDate>
+        <pubDate>Mon, 28 Dec 2026 21:21:57 GMT</pubDate>
         <language><![CDATA[ja]]></language>
+        <item>
+            <title><![CDATA[【SideMF@NFES】Wanna step in 長野公演 視聴コメント付きアーカイブ公開！公演アンケートも実施中！]]></title>
+            <description><![CDATA[#SideM #SideMFANFES_WSI]]></description>
+            <link>https://idolmaster-official.jp/news/01_20722.html</link>
+            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20722.html</guid>
+            <pubDate>Mon, 28 Dec 2026 09:00:00 GMT</pubDate>
+            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/009/2026/12/BMgNitnzPvM3DptKjK34gEZSrVPL5ANP.jpeg" length="0" type="image/jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[【シンデレラ】ようこそ那覇へ！🌺「でじます」×「アイドルマスター シンデレラガールズ」第２弾のKVや描き下ろしイラスト、第２弾コラボグッズ情報が解禁！！]]></title>
+            <description><![CDATA[#デレマス #でじます]]></description>
+            <link>https://idolmaster-official.jp/news/01_20709.html</link>
+            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20709.html</guid>
+            <pubDate>Mon, 28 Dec 2026 09:00:00 GMT</pubDate>
+            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/019/2026/12/iSuWN9mLvDuY3qyO8SJYiymcEciPRk1h.jpeg" length="0" type="image/jpeg"/>
+        </item>
         <item>
             <title><![CDATA[【アイドルマスターシリーズ】静岡県袋井市「ふたマス!!!!!!グッズ」が1月16日14時より販売開始！]]></title>
             <description><![CDATA[#ふたマス]]></description>
@@ -65,20 +81,20 @@
             <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/012/2025/10/X2frVBEOwaowj3WsNmawKip9CbYtgwve.jpeg" length="0" type="image/jpeg"/>
         </item>
         <item>
-            <title><![CDATA[【 #ヴイアラ 】ゲストアイドルが登場！「公式オーディオドラマVol.3」がBOOTHにて発売開始！購入特典に描き下ろしイラストも！ゲストアイドルには日高 愛・玲音が登場！]]></title>
-            <description><![CDATA[【 #ヴイアラ 】ゲストアイドルが登場！「公式オーディオドラマVol.3」がBOOTHにて発売開始！購入特典に描き下ろしイラストも！ゲストアイドルには日高 愛・玲音が登場！]]></description>
-            <link>https://idolmaster-official.jp/news/01_20706.html</link>
-            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20706.html</guid>
-            <pubDate>Sat, 26 Dec 2026 10:30:00 GMT</pubDate>
-            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/011/2026/12/SYJSh6MVfQvuotqMXwDzYBTetQ30SCBK.jpeg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
             <title><![CDATA[【 #ヴイアラ 】『vα-liv 3rdLIVE & MEETING差し入れコミュボイス』がBOOTHにて販売開始！]]></title>
             <description><![CDATA[【 #ヴイアラ 】『vα-liv 3rdLIVE & MEETING差し入れコミュボイス』がBOOTHにて販売開始！]]></description>
             <link>https://idolmaster-official.jp/news/01_20705.html</link>
             <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20705.html</guid>
             <pubDate>Sat, 26 Dec 2026 10:30:00 GMT</pubDate>
             <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/011/2026/12/fx4dzVpkYI8yWCWaY6NoAV3ugxYIOKHb.jpeg" length="0" type="image/jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[【 #ヴイアラ 】ゲストアイドルが登場！「公式オーディオドラマVol.3」がBOOTHにて発売開始！購入特典に描き下ろしイラストも！ゲストアイドルには日高 愛・玲音が登場！]]></title>
+            <description><![CDATA[【 #ヴイアラ 】ゲストアイドルが登場！「公式オーディオドラマVol.3」がBOOTHにて発売開始！購入特典に描き下ろしイラストも！ゲストアイドルには日高 愛・玲音が登場！]]></description>
+            <link>https://idolmaster-official.jp/news/01_20706.html</link>
+            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20706.html</guid>
+            <pubDate>Sat, 26 Dec 2026 10:30:00 GMT</pubDate>
+            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/011/2026/12/SYJSh6MVfQvuotqMXwDzYBTetQ30SCBK.jpeg" length="0" type="image/jpeg"/>
         </item>
         <item>
             <title><![CDATA[【 #ヴイアラ 】3rdLIVE&MEETINGの＜名古屋公演＞現地チケット一般発売（先着）・＜東京公演＞現地チケット アソビストア一般会員3次先行が受付中！お申込みの受付は1/24(日)23:59まで！]]></title>
@@ -97,20 +113,20 @@
             <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/009/2026/12/8vFhVaSCfxcaPhPPlRoTEw2rFfKfHy1m.jpeg" length="0" type="image/jpeg"/>
         </item>
         <item>
-            <title><![CDATA[【シャニマス】つくりより「shiny, the first REFRAC7IONS " Still blue "」協賛商品の一般販売がスタート！]]></title>
-            <description><![CDATA[#シャニマス #シャイニーカラーズ]]></description>
-            <link>https://idolmaster-official.jp/news/01_20645.html</link>
-            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20645.html</guid>
-            <pubDate>Fri, 25 Dec 2026 09:00:00 GMT</pubDate>
-            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/019/2026/12/BeOL73SEyyRItjHJ6h7bn1BZ3gO7uENo.jpeg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
             <title><![CDATA[【学マス】 「学園アイドルマスター　ねむらせ隊」がガシャポンに登場！]]></title>
             <description><![CDATA[#学マス ＃学園アイドルマスター]]></description>
             <link>https://idolmaster-official.jp/news/01_20619.html</link>
             <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20619.html</guid>
             <pubDate>Fri, 25 Dec 2026 09:00:00 GMT</pubDate>
             <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/023/2026/12/Za1FZdoRgUugWufbccGKSeuws8bVlRrm.jpeg" length="0" type="image/jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[【シャニマス】つくりより「shiny, the first REFRAC7IONS " Still blue "」協賛商品の一般販売がスタート！]]></title>
+            <description><![CDATA[#シャニマス #シャイニーカラーズ]]></description>
+            <link>https://idolmaster-official.jp/news/01_20645.html</link>
+            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20645.html</guid>
+            <pubDate>Fri, 25 Dec 2026 09:00:00 GMT</pubDate>
+            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/019/2026/12/BeOL73SEyyRItjHJ6h7bn1BZ3gO7uENo.jpeg" length="0" type="image/jpeg"/>
         </item>
         <item>
             <title><![CDATA[【765】如月千早武道館単独公演「OathONE」リバイバル上映実施決定！視聴期間は＜1/11~1/26まで＞ チケット絶賛販売中！]]></title>
@@ -369,14 +385,6 @@
             <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/1004/2026/11/R6efMOgdDYZEkn2Ixdv1XxyW41lGm7Kn.jpeg" length="0" type="image/jpeg"/>
         </item>
         <item>
-            <title><![CDATA[【MOIW2025】「THE IDOLM@STER M＠STERS OF IDOL WORLD 2025」Blu-ray PERFECT BOXが本日発売！！カードフォリオ MOIW2025 プレミアムパックも数量限定で再販売！]]></title>
-            <description><![CDATA[#アイマスMOIW2025 #描きマスMOIW2025]]></description>
-            <link>https://idolmaster-official.jp/news/01_20668.html</link>
-            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20668.html</guid>
-            <pubDate>Wed, 23 Dec 2026 03:00:00 GMT</pubDate>
-            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/009/2026/12/DsrOeizRy7UCWxgyMoamhI5ABx0mXhnb.jpeg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
             <title><![CDATA[【シンデレラ】グッズシリーズ「Memory Pict.」第10弾:｡･:*  本日より10th Pict.（二宮飛鳥・森久保乃々）が受注開始です！]]></title>
             <description><![CDATA[#メモピク #デレマス #imas_cg]]></description>
             <link>https://idolmaster-official.jp/news/01_20580.html</link>
@@ -385,28 +393,20 @@
             <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/021/2026/12/QP2twZ9tjV1XKNv1VZKf3U27njQUFaqk.jpeg" length="0" type="image/jpeg"/>
         </item>
         <item>
+            <title><![CDATA[【MOIW2025】「THE IDOLM@STER M＠STERS OF IDOL WORLD 2025」Blu-ray PERFECT BOXが本日発売！！カードフォリオ MOIW2025 プレミアムパックも数量限定で再販売！]]></title>
+            <description><![CDATA[#アイマスMOIW2025 #描きマスMOIW2025]]></description>
+            <link>https://idolmaster-official.jp/news/01_20668.html</link>
+            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20668.html</guid>
+            <pubDate>Wed, 23 Dec 2026 03:00:00 GMT</pubDate>
+            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/009/2026/12/DsrOeizRy7UCWxgyMoamhI5ABx0mXhnb.jpeg" length="0" type="image/jpeg"/>
+        </item>
+        <item>
             <title><![CDATA[【生配信】「IM＠S RADIO」次回放送は1月5日(火)20時～ パーソナリティお二人によるお正月の映像付き生放送！]]></title>
             <description><![CDATA[#アイマスch #ラジマス ]]></description>
             <link>https://idolmaster-official.jp/news/01_20641.html</link>
             <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20641.html</guid>
             <pubDate>Tue, 22 Dec 2026 12:00:00 GMT</pubDate>
             <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/002/2026/12/nCFvz8oy0V2ub1mhbGRu229ivZZifR1Y.jpeg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[【 #ヴイアラ 】3rdLIVE&MEETINGの＜名古屋公演＞現地チケット一般発売（先着）・＜東京公演＞現地チケット アソビストア一般会員3次先行が12/26(土)12時より開始！お申込みの受付は1/24(日)23:59まで！]]></title>
-            <description><![CDATA[【 #ヴイアラ 】3rdLIVE&MEETINGの＜名古屋公演＞現地チケット一般発売（先着）・＜東京公演＞現地チケット アソビストア一般会員3次先行が12/26(土)12時より開始！お申込みの受付は1/24(日)23:59まで！]]></description>
-            <link>https://idolmaster-official.jp/news/01_20644.html</link>
-            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20644.html</guid>
-            <pubDate>Tue, 22 Dec 2026 10:00:00 GMT</pubDate>
-            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/011/2026/12/vVlklTX0UAettvlMd00nPBjNhyXYtTSI.jpeg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[【SideMF@NFES】～Wanna step in～ 長野公演 いよいよ今週末開催！展示・物販など現地施策情報を要チェック＆DAY1 昼公演の冒頭無料配信が決定！＆現地チケット・配信チケットも販売中！]]></title>
-            <description><![CDATA[#SideM #SideMFANFES_WSI]]></description>
-            <link>https://idolmaster-official.jp/news/01_20636.html</link>
-            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20636.html</guid>
-            <pubDate>Tue, 22 Dec 2026 09:00:00 GMT</pubDate>
-            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/009/2026/12/y5eUr6s5UwyTl7kyNVFkGoG3xUtqR6ID.jpeg" length="0" type="image/jpeg"/>
         </item>
     </channel>
 </rss>

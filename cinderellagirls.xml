@@ -4,10 +4,18 @@
         <description><![CDATA[アイマスポータルのニュースをRSSで提供している非公式サイトです。]]></description>
         <link>https://idolmaster-official.jp/news</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Mon, 28 Dec 2026 07:45:25 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 28 Dec 2026 21:21:57 GMT</lastBuildDate>
         <atom:link href="https://raw.githubusercontent.com/ogatomo21/idolmaster-unofficial-rss/refs/heads/rss/cinderellagirls.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Mon, 28 Dec 2026 07:45:25 GMT</pubDate>
+        <pubDate>Mon, 28 Dec 2026 21:21:57 GMT</pubDate>
         <language><![CDATA[ja]]></language>
+        <item>
+            <title><![CDATA[【シンデレラ】ようこそ那覇へ！🌺「でじます」×「アイドルマスター シンデレラガールズ」第２弾のKVや描き下ろしイラスト、第２弾コラボグッズ情報が解禁！！]]></title>
+            <description><![CDATA[#デレマス #でじます]]></description>
+            <link>https://idolmaster-official.jp/news/01_20709.html</link>
+            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20709.html</guid>
+            <pubDate>Mon, 28 Dec 2026 09:00:00 GMT</pubDate>
+            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/019/2026/12/iSuWN9mLvDuY3qyO8SJYiymcEciPRk1h.jpeg" length="0" type="image/jpeg"/>
+        </item>
         <item>
             <title><![CDATA[【アイドルマスターシリーズ】静岡県袋井市「ふたマス!!!!!!グッズ」が1月16日14時より販売開始！]]></title>
             <description><![CDATA[#ふたマス]]></description>
@@ -399,14 +407,6 @@
             <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20456.html</guid>
             <pubDate>Mon, 30 Nov 2026 09:00:00 GMT</pubDate>
             <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/021/2026/11/I71IljXv9RnCjcKZ6sOabfQFx1jSHPEt.jpeg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[【シンデレラ】「ATHOME xR LIVE Apple of my アイ」現地チケット アソビストア一般会員二次先行が本日11月30日(月)よりスタート🍎]]></title>
-            <description><![CDATA[#あぷあい公演 #おかえりんご]]></description>
-            <link>https://idolmaster-official.jp/news/01_20439.html</link>
-            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20439.html</guid>
-            <pubDate>Mon, 30 Nov 2026 03:00:00 GMT</pubDate>
-            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/1004/2026/11/CBMhGOtd5i7JRLlIK3fOF5XJbCPUvA9M.jpeg" length="0" type="image/jpeg"/>
         </item>
     </channel>
 </rss>
