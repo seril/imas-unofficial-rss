@@ -4,10 +4,18 @@
         <description><![CDATA[アイマスポータルのニュースをRSSで提供している非公式サイトです。]]></description>
         <link>https://idolmaster-official.jp/news</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sun, 27 Dec 2026 17:16:11 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 28 Dec 2026 07:45:26 GMT</lastBuildDate>
         <atom:link href="https://raw.githubusercontent.com/ogatomo21/idolmaster-unofficial-rss/refs/heads/rss/shinycolors.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Sun, 27 Dec 2026 17:16:11 GMT</pubDate>
+        <pubDate>Mon, 28 Dec 2026 07:45:26 GMT</pubDate>
         <language><![CDATA[ja]]></language>
+        <item>
+            <title><![CDATA[【アイドルマスターシリーズ】静岡県袋井市「ふたマス!!!!!!グッズ」が1月16日14時より販売開始！]]></title>
+            <description><![CDATA[#ふたマス]]></description>
+            <link>https://idolmaster-official.jp/news/01_20704.html</link>
+            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20704.html</guid>
+            <pubDate>Mon, 28 Dec 2026 02:30:00 GMT</pubDate>
+            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/017/2026/12/bu2YbuJsVf7ywF1t62bizMFRlgGsLO8l.jpeg" length="0" type="image/jpeg"/>
+        </item>
         <item>
             <title><![CDATA[【283_noctchill】本日12月27日(日)12時より『283 Production LIVE Performance noctchill』一般販売（先着）が開始しました！]]></title>
             <description><![CDATA[#ノクチル_さよなら透明]]></description>
@@ -399,14 +407,6 @@
             <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20481.html</guid>
             <pubDate>Thu, 03 Dec 2026 06:05:00 GMT</pubDate>
             <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/021/2026/12/PZp6SFJW9sLJMwqsPjgHAM50JblnZO6D.jpeg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[【REFRAC7IONS】「shiny, the first REFRAC7IONS " Still blue "」現地会場物販の実施が決定！物販整理券受付は12月4日(金)13:00よりスタート！カードフォリオ シャイニーカラーズver. vol.3も販売予定！]]></title>
-            <description><![CDATA[#シャニマス_リフラクションズライブ #シャニマス]]></description>
-            <link>https://idolmaster-official.jp/news/01_20484.html</link>
-            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20484.html</guid>
-            <pubDate>Thu, 03 Dec 2026 06:00:00 GMT</pubDate>
-            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/021/2026/12/0UBfH2oczwMtCpIJFZyGvh3CbuUZfQND.jpeg" length="0" type="image/jpeg"/>
         </item>
     </channel>
 </rss>
