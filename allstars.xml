@@ -4,10 +4,18 @@
         <description><![CDATA[アイマスポータルのニュースをRSSで提供している非公式サイトです。]]></description>
         <link>https://idolmaster-official.jp/news</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Wed, 30 Dec 2026 07:38:41 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 30 Dec 2026 18:17:12 GMT</lastBuildDate>
         <atom:link href="https://raw.githubusercontent.com/ogatomo21/idolmaster-unofficial-rss/refs/heads/rss/allstars.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Wed, 30 Dec 2026 07:38:41 GMT</pubDate>
+        <pubDate>Wed, 30 Dec 2026 18:17:12 GMT</pubDate>
         <language><![CDATA[ja]]></language>
+        <item>
+            <title><![CDATA[アニメ「アイドルマスター」全25話をYouTube アイドルマスターchにて無料公開！THE IDOLM@STER anime series is now streaming for FREE!]]></title>
+            <description><![CDATA[アニメ「アイドルマスター」全25話をYouTube アイドルマスターchにて無料公開！THE IDOLM@STER anime series is now streaming for FREE!]]></description>
+            <link>https://idolmaster-official.jp/news/01_20715.html</link>
+            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20715.html</guid>
+            <pubDate>Wed, 30 Dec 2026 15:30:00 GMT</pubDate>
+            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/011/2026/12/NCtsUzy9dr1KxscfsOPnoxn2HWdRNr8B.jpeg" length="0" type="image/jpeg"/>
+        </item>
         <item>
             <title><![CDATA[【アイドルマスターシリーズ】静岡県袋井市「ふたマス!!!!!!グッズ」が1月16日14時より販売開始！]]></title>
             <description><![CDATA[#ふたマス]]></description>
@@ -399,14 +407,6 @@
             <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20034.html</guid>
             <pubDate>Tue, 29 Sep 2026 13:00:00 GMT</pubDate>
             <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/1004/2026/09/EkjZZtmWYDqCFi99VPZZnP1XiQAmg1WA.jpeg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[【生配信】「IM＠S RADIO」次回放送は10月13日(火)20時～ スタマス5周年特番 ゲスト山崎 はるかさん、田中 あいみさん！]]></title>
-            <description><![CDATA[#アイマスch #ラジマス #スタマス]]></description>
-            <link>https://idolmaster-official.jp/news/01_19986.html</link>
-            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_19986.html</guid>
-            <pubDate>Tue, 29 Sep 2026 12:25:00 GMT</pubDate>
-            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/002/2026/09/6jDalwr8rFASCzoVb1lO9hXHMTDXZZpY.jpeg" length="0" type="image/jpeg"/>
         </item>
     </channel>
 </rss>
