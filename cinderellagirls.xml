@@ -4,9 +4,9 @@
         <description><![CDATA[アイマスポータルのニュースをRSSで提供している非公式サイトです。]]></description>
         <link>https://idolmaster-official.jp/news</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Fri, 01 Jan 2027 07:52:45 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 01 Jan 2027 18:44:06 GMT</lastBuildDate>
         <atom:link href="https://raw.githubusercontent.com/ogatomo21/idolmaster-unofficial-rss/refs/heads/rss/cinderellagirls.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Fri, 01 Jan 2027 07:52:45 GMT</pubDate>
+        <pubDate>Fri, 01 Jan 2027 18:44:06 GMT</pubDate>
         <language><![CDATA[ja]]></language>
         <item>
             <title><![CDATA[【シンデレラ】ようこそ那覇へ！🌺「でじます」×「アイドルマスター シンデレラガールズ」第２弾のKVや描き下ろしイラスト、第２弾コラボグッズ情報が解禁！！]]></title>
@@ -169,20 +169,20 @@
             <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/012/2026/12/FHzaYtzkX4rDhDTyExIwtCOiCv67Y1W4.jpeg" length="0" type="image/jpeg"/>
         </item>
         <item>
-            <title><![CDATA[【シンデレラ】「15th ANNIVERSARY ORCHESTRA CONCERT ～ シンデレラの演奏会 ～」会場物販の実施が決定！公演パンフレットの会場販売も決定！]]></title>
-            <description><![CDATA[#デレマスオーケストラ]]></description>
-            <link>https://idolmaster-official.jp/news/01_20629.html</link>
-            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20629.html</guid>
-            <pubDate>Mon, 21 Dec 2026 03:00:00 GMT</pubDate>
-            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/011/2026/12/HrZPWP67xj5YJBlXadnhABeaS3Xo3F6K.jpeg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
             <title><![CDATA[【シンデレラ】「-The Last Order-THE IDOLM@STER CINDERELLA GIRLS ×HUB」コラボグッズ EC販売が決定🎉本日18時より販売開始！【1/11(月)まで】]]></title>
             <description><![CDATA[#imas_cg #デレマス]]></description>
             <link>https://idolmaster-official.jp/news/01_20630.html</link>
             <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20630.html</guid>
             <pubDate>Mon, 21 Dec 2026 03:00:00 GMT</pubDate>
             <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/017/2026/12/x1Q8X3mDlmuT0K7Hj8xhA1e9fgkyehw9.jpeg" length="0" type="image/jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[【シンデレラ】「15th ANNIVERSARY ORCHESTRA CONCERT ～ シンデレラの演奏会 ～」会場物販の実施が決定！公演パンフレットの会場販売も決定！]]></title>
+            <description><![CDATA[#デレマスオーケストラ]]></description>
+            <link>https://idolmaster-official.jp/news/01_20629.html</link>
+            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20629.html</guid>
+            <pubDate>Mon, 21 Dec 2026 03:00:00 GMT</pubDate>
+            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/011/2026/12/HrZPWP67xj5YJBlXadnhABeaS3Xo3F6K.jpeg" length="0" type="image/jpeg"/>
         </item>
         <item>
             <title><![CDATA[★本日まで★【デレミリ合同ライブ】「CINDERELLA GIRLS × MILLION LIVE! CLASH M@TCH!!」オリジナルのぼりプロデュース権の購入エントリー＆デザイン提出は本日12月20日(日)23:59まで！！！]]></title>
@@ -249,20 +249,20 @@
             <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/007/2026/12/EXPIOxWUZxQy7tzK1iOWpi33b0MWarim.jpeg" length="0" type="image/jpeg"/>
         </item>
         <item>
-            <title><![CDATA[【シンデレラ】『カードフォリオ シンデレラガールズver.vol.4.5.6』の限定数量特別販売が開始！特別な機会をお見逃しなく♬]]></title>
-            <description><![CDATA[#デレマス #カードフォリオ]]></description>
-            <link>https://idolmaster-official.jp/news/01_20603.html</link>
-            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20603.html</guid>
-            <pubDate>Fri, 11 Dec 2026 09:00:00 GMT</pubDate>
-            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/007/2026/12/V4aj8m4sy8zGBL95OfDyV9GtLjJTv3Ek.jpeg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
             <title><![CDATA[【シンデレラ】「ATHOME xR LIVE Apple of my アイ」の公式グッズ数量限定販売が12/11(金)よりスタート！]]></title>
             <description><![CDATA[#あぷあい公演 #おかえりんご]]></description>
             <link>https://idolmaster-official.jp/news/01_20599.html</link>
             <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20599.html</guid>
             <pubDate>Fri, 11 Dec 2026 09:00:00 GMT</pubDate>
             <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/011/2026/12/cCUOMZKDPq1hf1P43waOyVF7yLAAQec1.jpeg" length="0" type="image/jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[【シンデレラ】『カードフォリオ シンデレラガールズver.vol.4.5.6』の限定数量特別販売が開始！特別な機会をお見逃しなく♬]]></title>
+            <description><![CDATA[#デレマス #カードフォリオ]]></description>
+            <link>https://idolmaster-official.jp/news/01_20603.html</link>
+            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20603.html</guid>
+            <pubDate>Fri, 11 Dec 2026 09:00:00 GMT</pubDate>
+            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/007/2026/12/V4aj8m4sy8zGBL95OfDyV9GtLjJTv3Ek.jpeg" length="0" type="image/jpeg"/>
         </item>
         <item>
             <title><![CDATA[【シンデレラ】POP UP STORE『アイドルマスター シンデレラガールズ』Diva of Flores開催決定！]]></title>
@@ -321,20 +321,20 @@
             <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/011/2026/12/yP1NL9xWe2jarLIpRmZWzQ8XX6jEHj1J.jpeg" length="0" type="image/jpeg"/>
         </item>
         <item>
-            <title><![CDATA[【YouTube】「【ラジオ】冒頭15分は誰でも聞ける！2026年12月メンバー限定配信」配信ページ公開のお知らせ【アイドルマスターチャンネル】]]></title>
-            <description><![CDATA[#アイマスch]]></description>
-            <link>https://idolmaster-official.jp/news/01_20497.html</link>
-            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20497.html</guid>
-            <pubDate>Mon, 07 Dec 2026 09:00:00 GMT</pubDate>
-            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/002/2026/12/q9cVcjp9QpAzZQ3WHYPFv7Nqz2GqQB3K.jpeg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
             <title><![CDATA[【765】【シンデレラ】12月12・13日大阪・オリックス劇場にて開催される「xR LIVE REVIVAL」　現地チケット一般先着販売２次 & 当日券販売のお知らせ]]></title>
             <description><![CDATA[#アイマスxR_REVIVAL #はんげつ_REVIVAL #トイボ公演_もういっかい]]></description>
             <link>https://idolmaster-official.jp/news/01_20526.html</link>
             <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20526.html</guid>
             <pubDate>Mon, 07 Dec 2026 09:00:00 GMT</pubDate>
             <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/010/2026/12/CCIyg3pBDp9AtNW2JgdU0dIydPM2nFYb.jpeg" length="0" type="image/jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[【YouTube】「【ラジオ】冒頭15分は誰でも聞ける！2026年12月メンバー限定配信」配信ページ公開のお知らせ【アイドルマスターチャンネル】]]></title>
+            <description><![CDATA[#アイマスch]]></description>
+            <link>https://idolmaster-official.jp/news/01_20497.html</link>
+            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20497.html</guid>
+            <pubDate>Mon, 07 Dec 2026 09:00:00 GMT</pubDate>
+            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/002/2026/12/q9cVcjp9QpAzZQ3WHYPFv7Nqz2GqQB3K.jpeg" length="0" type="image/jpeg"/>
         </item>
         <item>
             <title><![CDATA[【本日まで！】CINDERELLA GIRLS × MILLION LIVE! CLASH M@TCH!!公式グッズ事前二次販売は本日12/6まで！！]]></title>
@@ -361,20 +361,20 @@
             <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/010/2026/12/jZpuOjMcE7wxB2iybbt8oKL5SCU2vPsi.jpeg" length="0" type="image/jpeg"/>
         </item>
         <item>
-            <title><![CDATA[【シンデレラ】本日18時から！トークショーイベントを含む各種コラボチケットとホテル予約の先着販売開始！グッズ情報なども公開♪]]></title>
-            <description><![CDATA[#imas_cg #デレマス]]></description>
-            <link>https://idolmaster-official.jp/news/01_20503.html</link>
-            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20503.html</guid>
-            <pubDate>Fri, 04 Dec 2026 03:00:00 GMT</pubDate>
-            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/017/2026/12/ntpDcuFpWYnNaRcDujn26cTOqsrePXyy.jpeg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
             <title><![CDATA[【シンデレラ】15th ANNIVERSARY PARTY!!!! ~ for your ONE ~ 同時視聴上映会は今週末開催！配信視聴チケット販売中！]]></title>
             <description><![CDATA[#シンデレラ15thPARTY ]]></description>
             <link>https://idolmaster-official.jp/news/01_20501.html</link>
             <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20501.html</guid>
             <pubDate>Fri, 04 Dec 2026 03:00:00 GMT</pubDate>
             <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/011/2026/12/42pOfQqoEtUh1TKgb1TQaQTnNhgHfK4P.jpeg" length="0" type="image/jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[【シンデレラ】本日18時から！トークショーイベントを含む各種コラボチケットとホテル予約の先着販売開始！グッズ情報なども公開♪]]></title>
+            <description><![CDATA[#imas_cg #デレマス]]></description>
+            <link>https://idolmaster-official.jp/news/01_20503.html</link>
+            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20503.html</guid>
+            <pubDate>Fri, 04 Dec 2026 03:00:00 GMT</pubDate>
+            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/017/2026/12/ntpDcuFpWYnNaRcDujn26cTOqsrePXyy.jpeg" length="0" type="image/jpeg"/>
         </item>
         <item>
             <title><![CDATA[【YouTube】「15th ANNIVERSARY PARTY!!!! シンデレラバンドのリハーサル＆ステージ紹介！」公開のお知らせ【アイドルマスターチャンネル】]]></title>
