@@ -4,10 +4,18 @@
         <description><![CDATA[アイマスポータルのニュースをRSSで提供している非公式サイトです。]]></description>
         <link>https://idolmaster-official.jp/news</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Thu, 31 Dec 2026 18:25:21 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 01 Jan 2027 07:52:44 GMT</lastBuildDate>
         <atom:link href="https://raw.githubusercontent.com/ogatomo21/idolmaster-unofficial-rss/refs/heads/rss/gakuen.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Thu, 31 Dec 2026 18:25:21 GMT</pubDate>
+        <pubDate>Fri, 01 Jan 2027 07:52:44 GMT</pubDate>
         <language><![CDATA[ja]]></language>
+        <item>
+            <title><![CDATA[【学マス】「2択を当て続けろ！新年初星運試し」プレゼントキャンペーン開催中！]]></title>
+            <description><![CDATA[#学園アイドルマスター #新年初星運試し]]></description>
+            <link>https://idolmaster-official.jp/news/01_20701.html</link>
+            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20701.html</guid>
+            <pubDate>Fri, 01 Jan 2027 03:00:00 GMT</pubDate>
+            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/1008/2026/12/BsaRXqMGbxgt3nnEn892CrjjHqNbL420.jpeg" length="0" type="image/jpeg"/>
+        </item>
         <item>
             <title><![CDATA[【アイドルマスターシリーズ】静岡県袋井市「ふたマス!!!!!!グッズ」が1月16日14時より販売開始！]]></title>
             <description><![CDATA[#ふたマス]]></description>
@@ -399,14 +407,6 @@
             <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20321.html</guid>
             <pubDate>Sat, 07 Nov 2026 15:00:00 GMT</pubDate>
             <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/1008/2026/11/lShYOPTw9DyD0m98uQGJ0hqQ0zIozd59.jpeg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[【学マス】スチームパンクテーマの新作グッズ ～Gearbeat Concerto～ 発売決定！日本・中国にて本グッズのポップアップストアを同時開催♪]]></title>
-            <description><![CDATA[#学マス #学園アイドルマスター #学マスGearbeatConcerto]]></description>
-            <link>https://idolmaster-official.jp/news/01_20322.html</link>
-            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20322.html</guid>
-            <pubDate>Sat, 07 Nov 2026 11:20:00 GMT</pubDate>
-            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/013/2026/11/JVslxP9FPYoDqzU03tPvQ8o5cr0bfDr6.jpeg" length="0" type="image/jpeg"/>
         </item>
     </channel>
 </rss>
