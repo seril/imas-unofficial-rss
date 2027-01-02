@@ -4,9 +4,9 @@
         <description><![CDATA[アイマスポータルのニュースをRSSで提供している非公式サイトです。]]></description>
         <link>https://idolmaster-official.jp/news</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Fri, 01 Jan 2027 18:44:06 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 02 Jan 2027 07:31:13 GMT</lastBuildDate>
         <atom:link href="https://raw.githubusercontent.com/ogatomo21/idolmaster-unofficial-rss/refs/heads/rss/millionlive.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Fri, 01 Jan 2027 18:44:06 GMT</pubDate>
+        <pubDate>Sat, 02 Jan 2027 07:31:13 GMT</pubDate>
         <language><![CDATA[ja]]></language>
         <item>
             <title><![CDATA[【アイドルマスターシリーズ】静岡県袋井市「ふたマス!!!!!!グッズ」が1月16日14時より販売開始！]]></title>
@@ -65,20 +65,20 @@
             <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/023/2026/12/HKz5LIR76hjpX9V9eP6iXsH26QDLv4tv.jpeg" length="0" type="image/jpeg"/>
         </item>
         <item>
-            <title><![CDATA[『アイマス年末感謝祭🌎みんなで振り返りM@S』お知らせまとめ]]></title>
-            <description><![CDATA[#アイマス年末感謝祭2026 #IMASYearEndStream2026]]></description>
-            <link>https://idolmaster-official.jp/news/01_20512.html</link>
-            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20512.html</guid>
-            <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
-            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/002/2026/12/i0UQpwxhCiqc9uVs2LaFy0gGru7tGxuh.jpeg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
             <title><![CDATA[『アイマス年末感謝祭🌎みんなで振り返りM@S』各ブランドお知らせまとめ]]></title>
             <description><![CDATA[#アイマス年末感謝祭2026 #IMASYearEndStream2026]]></description>
             <link>https://idolmaster-official.jp/news/01_20511.html</link>
             <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20511.html</guid>
             <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
             <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/008/2026/12/Txruf89kSUiALei5Au9GmoO85QjoPCL3.jpeg" length="0" type="image/jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[『アイマス年末感謝祭🌎みんなで振り返りM@S』お知らせまとめ]]></title>
+            <description><![CDATA[#アイマス年末感謝祭2026 #IMASYearEndStream2026]]></description>
+            <link>https://idolmaster-official.jp/news/01_20512.html</link>
+            <guid isPermaLink="true">https://idolmaster-official.jp/news/01_20512.html</guid>
+            <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+            <enclosure url="https://cmsapi-frontend.idolmaster-official.jp/sitern/api/idolmaster/Image/get?path=/idolmaster/jp/article/002/2026/12/i0UQpwxhCiqc9uVs2LaFy0gGru7tGxuh.jpeg" length="0" type="image/jpeg"/>
         </item>
         <item>
             <title><![CDATA[【YouTube】【24/7Stream】『グルメ編「アイドルマスター」シリーズ楽曲プレイリスト』配信のお知らせ【アイドルマスターチャンネル】]]></title>
